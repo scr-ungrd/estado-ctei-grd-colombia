@@ -689,6 +689,33 @@ _ca_n = _ca.isin(["si", "no"]).sum()
 ca_n, ca_si, ca_si_pct = _n(_ca_n), _n((_ca == "si").sum()), _pct((_ca == "si").sum(), _ca_n)
 ```
 
+```{python}
+#| echo: false
+# Resumen visual interactivo (solo HTML): plantilla _resumen-visual.html con las cifras de este
+# render (procesos por año, amenazas y ciencia abierta). La plantilla se genera con
+# resumen-visual/construir_ecg.py; las demás cifras del tablero son las que el texto da escritas.
+import json
+from IPython.display import HTML
+
+_rv_years = list(range(PROC_YEARS[0], PROC_YEARS[1] + 1))
+_rv_ct = pd.crosstab(_pr["AÑO"].astype(int), _pr["PROCESO"]).reindex(_rv_years, fill_value=0)
+_rv = {
+    "proc": {"n": int(len(_pr)), "con": int(_pc.get("Conocimiento", 0)),
+             "con_f": round(_pc.get("Conocimiento", 0) / len(_pr) * 100, 1),
+             "pct": [proc_con_pct, proc_red_pct, proc_man_pct], "years": _rv_years,
+             "by": {k: [int(_rv_ct[k].get(y, 0)) if k in _rv_ct else 0 for y in _rv_years]
+                    for k in ("Conocimiento", "Reduccion", "Manejo")}},
+    "am": {"top": [[k, int(v)] for k, v in _am.head(6).items()],
+           "pct": [am_sis_pct, am_mm_pct, am_inu_pct], "resto": am_resto_max},
+    "oa": {"n": int(_da_n), "si": int((_da == "si").sum()), "si_pct": oa_si_pct,
+           "si_f": round((_da == "si").sum() / _da_n * 100, 1)},
+    "ca": {"n": int(_ca_n), "si": int((_ca == "si").sum()), "si_pct": ca_si_pct},
+    "fin": {"si_pct": fin_si_pct, "min_pct": fin_min_pct},
+}
+HTML(open("_resumen-visual.html", encoding="utf-8").read()
+     .replace("/*__DATOS__*/null", json.dumps(_rv, ensure_ascii=False)))
+```
+
 # Introducción
 
 Para monitorear la implementación de la CTeI en el Marco de Sendai, el progreso en las 58 acciones de la Hoja de Ruta de Ciencia y Tecnología constituye un referente para determinar el estado de la ciencia y la tecnología en GRD en los países. Una evaluación del estado de la CTeI es un diagnóstico sistemático y periódico de las capacidades científicas, tecnológicas e institucionales. También un diagnóstico de la producción, disponibilidad y aplicación del conocimiento, la innovación, la articulación entre ciencia, política y sociedad y las brechas que limitan la generación y utilización de evidencia, herramientas y soluciones para comprender, anticipar, prevenir y reducir el riesgo de desastres (UNDRR, 2016, 2022, 2024).
