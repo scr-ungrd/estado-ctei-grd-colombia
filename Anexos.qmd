@@ -4,7 +4,7 @@ title: "Anexos"
 
 ## Anexo 1. Hoja de ruta de ciencia y tecnología para apoyar la implementación del Marco de Sendai para la Reducción del Riesgo de Desastres 2015-2030
 
-**Estructura de la hoja de ruta.** La Hoja de Ruta de Ciencia y Tecnología revisada para apoyar la implementación del Marco de Sendai para la Reducción del Riesgo de Desastres 2015-2030 incluye cuatro resultados esperados y cincuenta y ocho acciones en el marco de las cuatro Prioridades de Acción del Marco de Sendai:
+**Estructura de la hoja de ruta.** La [Hoja de Ruta de Ciencia y Tecnología](https://www.preventionweb.net/files/65131_file.pdf) (UNDRR, 2016) revisada para apoyar la implementación del [Marco de Sendai para la Reducción del Riesgo de Desastres 2015-2030](https://www.preventionweb.net/files/43291_spanishsendaiframeworkfordisasterri.pdf) (UNDRR, 2015) incluye cuatro resultados esperados y cincuenta y ocho acciones en el marco de las cuatro Prioridades de Acción del Marco de Sendai:
 
 - **Resultado 1: Evaluar y actualizar datos y conocimientos.** El estado de los datos, el conocimiento científico, local e indígena y la experiencia técnica se evalúan, actualizan y están disponibles sobre el espectro de peligros de Sendai.
 - **Resultado 2: Difusión.** La evidencia científica se sintetiza, produce y difunde de manera oportuna y accesible, respondiendo a las necesidades de conocimiento de los responsables políticos y los profesionales.

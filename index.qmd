@@ -718,11 +718,11 @@ HTML(open("_resumen-visual.html", encoding="utf-8").read()
 
 # Introducción
 
-Para monitorear la implementación de la CTeI en el Marco de Sendai, el progreso en las 58 acciones de la Hoja de Ruta de Ciencia y Tecnología constituye un referente para determinar el estado de la ciencia y la tecnología en GRD en los países. Una evaluación del estado de la CTeI es un diagnóstico sistemático y periódico de las capacidades científicas, tecnológicas e institucionales. También un diagnóstico de la producción, disponibilidad y aplicación del conocimiento, la innovación, la articulación entre ciencia, política y sociedad y las brechas que limitan la generación y utilización de evidencia, herramientas y soluciones para comprender, anticipar, prevenir y reducir el riesgo de desastres (UNDRR, 2016, 2022, 2024).
+Para monitorear la implementación de la CTeI en el Marco de Sendai (UNDRR, 2015), el progreso en las 58 acciones de la Hoja de Ruta de Ciencia y Tecnología (UNDRR, 2016) constituye un referente para determinar el estado de la ciencia y la tecnología en GRD en los países. Una evaluación del estado de la CTeI es un diagnóstico sistemático y periódico de las capacidades científicas, tecnológicas e institucionales. También un diagnóstico de la producción, disponibilidad y aplicación del conocimiento, la innovación, la articulación entre ciencia, política y sociedad y las brechas que limitan la generación y utilización de evidencia, herramientas y soluciones para comprender, anticipar, prevenir y reducir el riesgo de desastres (UNDRR, 2016, 2022a, 2024b).
 
 Colombia no ha realizado evaluaciones sistemáticas del estado de la CTeI en GRD. Realizarlas constituye un instrumento de inteligencia estratégica para el SNGRD al analizar sus capacidades e infraestructuras, la pertinencia y aplicación del conocimiento frente a las necesidades de la gestión del riesgo, así como sus procesos de adopción, transferencia, articulación e implementación territorial. De esta manera, sus resultados pueden orientar las decisiones de inversión, coordinación institucional, fortalecimiento de capacidades y formulación de agendas de investigación, innovación, desarrollo tecnológico y política científica. 
 
-La evolución de las evaluaciones promovidas por UNDRR han transitado del análisis de la producción de conocimiento e inventario de capacidades hacia la consideración de su aplicación, innovación, gobernanza, capacidades, localización y articulación con otros actores y sectores (UNDRR, 2020, 2022, 2024).
+La evolución de las evaluaciones promovidas por UNDRR han transitado del análisis de la producción de conocimiento e inventario de capacidades hacia la consideración de su aplicación, innovación, gobernanza, capacidades, localización y articulación con otros actores y sectores (UNDRR, 2020, 2022a, 2024b).
 
 Esta sección presenta la primera evaluación nacional del estado de la CTeI de los desastres a través de cuatro dimensiones: 
 
@@ -1087,7 +1087,7 @@ Un grupo de investigación, desarrollo tecnológico o de innovación es un conju
 
 Acorde a la Plataforma ScienTI de Minciencias se estima existen 59 grupos de investigación con una relación directa en GRD (Tabla 3). Los grupos corresponden a cuatro grandes áreas de conocimiento: ingeniería y tecnología (18 grupos), ciencias naturales (15 grupos), ciencias médicas y de la salud (7 grupos), ciencias sociales (7 grupos). Las ciudades con mayor cantidad de grupos son Bogotá, D.C. (20), Medellín (6), Cali (5), y Barranquilla (5). Sin embargo, es probable que una proporción significativa del conocimiento relacionado con la GRD se produzca por grupos con líneas de investigación no declaradas explícitamente a desastres en la plataforma ScienTI. Por ejemplo, el número de grupos de investigación puede ser mayor al sumar áreas relacionadas como 15 grupos en geotecnia, 7 grupos de soluciones basadas en la naturaleza, 6 grupos en astrofísica, 3 grupos en ordenamiento territorial, o alguno de los 358 grupos en salud pública citando algunas áreas. 
 
-Así mismo, se identificaron 13 institutos de investigación de los cuales ocho poseen reconocimiento de Minciencias y cuatro centros de ciencia reconocidos. Estos valores pueden ser mayores entendiendo que cerca del 80% de los 40 centros/institutos de investigación y de los 155 centro de ciencia reconocidos podrían tener capacidades científicas para investigar en ciencia de los desastres (i.e., investigar en al menos uno de los ocho grupos de amenazas definidos por los Hazard Information Profiles de UNDRR-ISC). Estas capacidades muestran que desde hace más de una década en Colombia existen institutos, centros y grupos de investigación bien establecidos, altamente productivos, y con reconocimiento.
+Así mismo, se identificaron 13 institutos de investigación de los cuales ocho poseen reconocimiento de Minciencias y cuatro centros de ciencia reconocidos. Estos valores pueden ser mayores entendiendo que cerca del 80% de los 40 centros/institutos de investigación y de los 155 centro de ciencia reconocidos podrían tener capacidades científicas para investigar en ciencia de los desastres (i.e., investigar en al menos uno de los ocho grupos de amenazas definidos por los Hazard Information Profiles de UNDRR-ISC (UNDRR & ISC, 2025d)). Estas capacidades muestran que desde hace más de una década en Colombia existen institutos, centros y grupos de investigación bien establecidos, altamente productivos, y con reconocimiento.
 
 ```{ojs}
 //| echo: false
@@ -1641,7 +1641,7 @@ Frecuencia de la producción científica en GRD por tipo de amenaza (n = `{pytho
 
 ```{ojs}
 //| label: fig-amenazas-frecuencia
-//| fig-cap: "**Producción científica por amenazas**. La frecuencia de producción de nuevo conocimiento por amenaza muestra que la amenaza sísmica presenta la mayor producción, seguida de los movimientos en masa, las inundaciones y los incendios forestales. La asignación a una amenaza para cada producto de conocimiento se realizó mediante un método híbrido según la taxonomía HIPs de UNDRR & ICS (2025d). La cual contiene 281 amenazas clasificadas en 8 clústeres. Se empleó un clasificador determinístico local (diccionario TEMA→HIPs + palabras clave, sin LLM) cubrió ~75 % de los registros válidos; el 25 % restante, con temas genéricos sin correspondencia léxica, se revisó manualmente mediante lectura de título y objetivo por Claude Sonnet 4.5 (Anthropic), validando cada asignación contra el catálogo oficial antes de incorporarla."
+//| fig-cap: "**Producción científica por amenazas**. La frecuencia de producción de nuevo conocimiento por amenaza muestra que la amenaza sísmica presenta la mayor producción, seguida de los movimientos en masa, las inundaciones y los incendios forestales. La asignación a una amenaza para cada producto de conocimiento se realizó mediante un método híbrido según la taxonomía HIPs de UNDRR & ISC (2025d). La cual contiene 281 amenazas clasificadas en 8 clústeres. Se empleó un clasificador determinístico local (diccionario TEMA→HIPs + palabras clave, sin LLM) cubrió ~75 % de los registros válidos; el 25 % restante, con temas genéricos sin correspondencia léxica, se revisó manualmente mediante lectura de título y objetivo por Claude Sonnet 4.5 (Anthropic), validando cada asignación contra el catálogo oficial antes de incorporarla."
 //| echo: false
 {
   const RENAME = {
@@ -1913,7 +1913,7 @@ Acorde con el Modelo de Reconocimiento y Medición de Grupos de Investigación e
 
 La producción de patentes revela dónde se concentra el esfuerzo inventivo, qué actores lo lideran y qué tan dependiente es un país del conocimiento generado en el exterior. Analizar sistemáticamente el registro de patentes vinculadas a la GRD permite identificar debilidades y fortalezas nacionales, orientar recursos de CTeI hacia los subcampos rezagados, y valorar si el país construye capacidades propias o si importa soluciones ya desarrolladas por otros. Sin embargo, un inventario de productos de Tipología 2 debe desarrollarse a futuro.
 
-Se consultaron patentes asociadas a códigos de la Clasificación Internacional de Patentes (International Patent Classification, IPC) en el Sistema de Información de Propiedad Industrial (SIPI) (ver Anexo 6). Entre 2020 y 2025 se presentaron 212 solicitudes de patentes (126 con titular colombiano). Se encontró que el desarrollo de tecnologías en Colombia es liderado por universidades, en línea con el patrón ya identificado para la producción científica en GRD. El registro de patentes muestra también una participación activa de la industria privada nacional. Del total de `{python} pat_total` patentes relevantes identificadas en SIPI para las `{python} pat_n_clases` clases IPC genéricas más asociadas a GRD, el `{python} pat_pct` (`{python} pat_co`) tiene titular colombiano (@tbl-patentes). 
+Se consultaron patentes asociadas a códigos de la Clasificación Internacional de Patentes (International Patent Classification, IPC; [OMPI, s.f.](https://ipcpub.wipo.int/)) en el Sistema de Información de Propiedad Industrial (SIPI) (ver Anexo 6). Entre 2020 y 2025 se presentaron 212 solicitudes de patentes (126 con titular colombiano). Se encontró que el desarrollo de tecnologías en Colombia es liderado por universidades, en línea con el patrón ya identificado para la producción científica en GRD. El registro de patentes muestra también una participación activa de la industria privada nacional. Del total de `{python} pat_total` patentes relevantes identificadas en SIPI para las `{python} pat_n_clases` clases IPC genéricas más asociadas a GRD, el `{python} pat_pct` (`{python} pat_co`) tiene titular colombiano (@tbl-patentes). 
 
 Universidades EAFIT, del Valle, EIA, de la Costa y de Medellín concentran buena parte de esa producción, junto con empresas privadas nacionales como Ecopetrol S.A., Cementos Argos S.A., Interconexión Eléctrica S.A. E.S.P. y numerosas S.A.S. de base tecnológica más pequeñas. Esta participación privada no es homogénea, ya que por ejemplo los instrumentos de prospección sísmica (G01V1) son dominados por multinacionales petroleras y la titularidad colombiana cae al `{python} pat_G01V1`, mientras que en sistemas de alarma y señalización (G08B) y en equipos de rescate y protección personal (A62B) alcanza el `{python} pat_G08B` y el `{python} pat_A62B`, respectivamente, impulsada principalmente por universidades y micro y pequeñas empresas más que por grandes compañías. El patrón sugiere que la tecnología colombiana se concentra en soluciones de menor intensidad de capital, dejando los subcampos más especializados en manos extranjeras.
 
@@ -2011,7 +2011,7 @@ Un hallazgo metodológico relevante para la vigilancia tecnológica futura es qu
 
 ## **Marco Estratégico de Gestión Integral del Riesgo de Desastres (MEGIR)**
 
-El MEGIR (<https://portal.gestiondelriesgo.gov.co/marcoestrategico>), es una línea orientadora del proceso de implementación del Plan Nacional para la Gestión del Riesgo de Desastres 2015-2030 (PNGRD), que emplea encuestas anuales para monitorear la inclusión de las políticas públicas de gestión de riesgo en los niveles territoriales (departamental y municipal), sectores nacionales, y sociedad-sector privado. El MEGIR tiene el propósito de fortalecer los procesos sociales de la gestión del riesgo en el marco de la Ley 1523 de 2012 y las capacidades mínimas a nivel territorial y sectorial.
+El MEGIR (<https://portal.gestiondelriesgo.gov.co/marcoestrategico>), es una línea orientadora del proceso de implementación del Plan Nacional para la Gestión del Riesgo de Desastres 2015-2030 (PNGRD), que emplea encuestas anuales para monitorear la inclusión de las políticas públicas de gestión de riesgo en los niveles territoriales (departamental y municipal), sectores nacionales, y sociedad-sector privado. El MEGIR tiene el propósito de fortalecer los procesos sociales de la gestión del riesgo en el marco de la Ley 1523 de 2012 (Congreso de Colombia, 2012) y las capacidades mínimas a nivel territorial y sectorial.
 
 Para realizar los diagnósticos territoriales y sectoriales en los 32 departamentos y 1102 municipios del país, el MEGIR realiza una encuesta con nueve componentes agrupados en cuatro ejes: i) Gobernanza territorial, ii) Gestión de los procesos de planificación e inversión, iii) Fortalecimiento operacional y iv) Gestión local, comunitaria y privada. 
 
@@ -2038,7 +2038,29 @@ En cuanto a los municipios, 71 municipios de 1103 respuestas indicaron que parti
 **MEGIR**: La participación territorial en CTeI para GRD es baja, sin inversión departamental real. Existen pocos registros en las encuestas de departamentos y municipios. Aunque sí existe participación en actividades de CTeI, pocos municipios invierten, y muy pocos formulan o ejecutan proyectos. La promoción continua desde los CDGRD y CMGRD hacia los CODECTI es necesaria.
 
 
-## Referencias
+# Referencias
+
+Congreso de Colombia. (2012, 24 de abril). *Ley 1523 de 2012, por la cual se adopta la política nacional de gestión del riesgo de desastres y se establece el Sistema Nacional de Gestión del Riesgo de Desastres y se dictan otras disposiciones*. Diario Oficial No. 48.411. <https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47141>
+
+Congreso de Colombia. (2020, 30 de septiembre). *Ley 2056 de 2020, por la cual se regula la organización y el funcionamiento del Sistema General de Regalías*. <https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=142858>
+
+Minciencias (Ministerio de Ciencia, Tecnología e Innovación). (2024). *Modelo de medición de grupos de investigación, desarrollo tecnológico o de innovación y de reconocimiento de investigadores del Sistema Nacional de Ciencia, Tecnología e Innovación 2024* (M601PR04G01, versión 02). Minciencias.
+
+Minciencias (Ministerio de Ciencia, Tecnología e Innovación). (2025). *Resolución No. 1531 de 2025: Por la cual se publican los resultados finales de la Convocatoria Nacional de Actualización y Transición para el Reconocimiento y Medición de Grupos de Investigación, Desarrollo Tecnológico o de Innovación, y para el Reconocimiento de Investigadores del Sistema Nacional de Ciencia, Tecnología e Innovación -- SNCTI 2024 (Convocatoria 957)*.
+
+OMPI (Organización Mundial de la Propiedad Intelectual). (s.f.). *Clasificación Internacional de Patentes (IPC)*. <https://ipcpub.wipo.int/>
 
 Paz, A., & Pardo-Díaz, C. (2024). Female researchers are under-represented in the Colombian science infrastructure. *PLoS ONE*, *19*(3), e0298964. <https://doi.org/10.1371/journal.pone.0298964>
+
+UNDRR (United Nations Office for Disaster Risk Reduction). (2015). *Marco de Sendai para la Reducción del Riesgo de Desastres 2015-2030*. Naciones Unidas. <https://www.preventionweb.net/files/43291_spanishsendaiframeworkfordisasterri.pdf>
+
+UNDRR (United Nations Office for Disaster Risk Reduction). (2016). *The Science and Technology Roadmap to Support the Implementation of the Sendai Framework for Disaster Risk Reduction 2015-2030*. <https://www.preventionweb.net/files/65131_file.pdf>
+
+UNDRR (United Nations Office for Disaster Risk Reduction). (2020). *Status of Science and Technology in Disaster Risk Reduction in Asia-Pacific 2020*. UNDRR.
+
+UNDRR (United Nations Office for Disaster Risk Reduction). (2022a). *Status of Science and Technology in Disaster Risk Reduction in Asia-Pacific 2022*. UNDRR.
+
+UNDRR (United Nations Office for Disaster Risk Reduction). (2024b). *Status of Science and Technology in Disaster Risk Reduction in Asia Pacific 2024*. UNDRR.
+
+UNDRR (United Nations Office for Disaster Risk Reduction) & ISC (International Science Council). (2025d). *Hazard definition and classification review: Technical report*. UNDRR; ISC. <https://doi.org/10.24948/2025.05>
 :::
