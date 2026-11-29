@@ -1883,7 +1883,6 @@ Estos resultados sugieren una brecha de género significativa en la conformació
 
 Esto plantea la necesidad de revisar los mecanismos de identificación, vinculación y visibilización de investigadoras en GRD, con miras a fortalecer la participación de las mujeres tanto en el registro de capacidades como en los procesos de formulación de la agenda nacional de CTeI en gestión del riesgo, evitando que la desigualdad observada en el talento humano se traslade a los resultados y prioridades de la política pública en la materia.
 
-
 ## **Producción de patentes en GRD**
 
 ```{python}
@@ -2022,10 +2021,7 @@ En el reporte MEGIR de 2025, solo 6 departamentos respondieron "SI" a la partici
 
 En cuanto a los municipios, 71 municipios de 1103 respuestas indicaron que participaron en actividades de CTeI, y 92 municipios respondieron que sí se realizó gestión o inversión de recursos para CTeI. Así mismo, 12 municipios reportaron ejecutar proyectos, y 12 municipios formular proyectos.	
 
-# **Conclusiones**
-
-::: {.callout-important style="background-color: #e3f0fbff; padding:20px; border: none !important;" appearance="minimal" icon="false"}
-**Caja 3 \| Mensajes clave del estado de la ciencia de los desastres.**
+# Conclusiones
 
 **Convocatorias nacionales**: La ciencia de los desastres se ha posicionado en las  convocatorias Minciencias dentro de su agenda de financiamiento. Minciencias lanzó 92 convocatorias de CTeI, de las cuales 41 permitieron postular proyectos o capital humano, con líneas temáticas explícitas en GRD.
 
@@ -2040,4 +2036,9 @@ En cuanto a los municipios, 71 municipios de 1103 respuestas indicaron que parti
 **Formación posgradual**: Existe una oferta activa de 10 especializaciones y 13 maestrías en GRD; sin embargo, no existe un programa de doctorado acreditado específico en GRD.
 
 **MEGIR**: La participación territorial en CTeI para GRD es baja, sin inversión departamental real. Existen pocos registros en las encuestas de departamentos y municipios. Aunque sí existe participación en actividades de CTeI, pocos municipios invierten, y muy pocos formulan o ejecutan proyectos. La promoción continua desde los CDGRD y CMGRD hacia los CODECTI es necesaria.
+
+
+## Referencias
+
+Paz, A., & Pardo-Díaz, C. (2024). Female researchers are under-represented in the Colombian science infrastructure. *PLoS ONE*, *19*(3), e0298964. <https://doi.org/10.1371/journal.pone.0298964>
 :::
