@@ -1,5 +1,5 @@
 ---
-title: "Estado de la ciencia, tecnología e innovación en gestión del riesgo de desastres"
+title: "Estado de la ciencia, tecnología e innovación en gestión del riesgo de desastres 2022–2026"
 subtitle: "Figuras y tablas interactivas"
 authors:
   - name: Mauricio Romero Torres
@@ -12,7 +12,7 @@ keywords:
   - ciencia, tecnología e innovación
   - conocimiento del riesgo
 abstract: |
-  El Marco de Sendai reconoce la ciencia, tecnología e innovación (CTeI) como un pilar para reducir el riesgo. Su Hoja de Ruta de Ciencia y Tecnología propone 58 acciones, entre ellas evaluar periódicamente el estado de la ciencia. Colombia, un país con riesgo de desastres alto no había evaluado si sus capacidades, financiación o producción científica responden a las necesidades de la gestión del riesgo de desastres (GRD). Aquí se presenta la primera evaluación nacional del estado de la CTeI en GRD con énfasis en el periodo 2020 a 2025. Se encontró que Colombia tiene capacidades consolidadas, pero su conocimiento se concentra en el diagnóstico del riesgo y llega poco a los territorios. Se encontró que 41 de 92 convocatorias de Minciencias incluyeron líneas explícitas en GRD y que las demandas territoriales en GRD disminiyeron de 71, en 27 departamentos (2023–2024), a 20, en 15 departamentos (2025–2026). El país tiene 59 grupos de investigación con alta relación con la GRD, 10 especializaciones y 13 maestrías, pero ningún doctorado específico. Cerca de cuatro de cada cinco productos científicos publicados entre 2020 y 2026 se dedican al proceso de conocimiento del riesgo, especialmente en riesgo sísmico, movimientos en masa e inundaciones. Solo uno de cada diez productos comparte datos o código abierto, y cerca de siete de cada diez investigadores son hombres. Estos resultados indican que la brecha principal no son las capacidades para generar conocimiento, sino su transferencia, aplicación, apertura y territorialización. Esta línea base es reproducible, pues todas las figuras y tablas se recalculan a partir de los datos de vigilancia publicados en el repositorio. Anticipamos que sirva para repetir la evaluación periódicamente y para orientar la Estrategia de Fomento de la CTeI en GRD, las convocatorias de Minciencias y la inversión del Sistema General de Regalías.
+  El Marco de Sendai reconoce la ciencia, tecnología e innovación (CTeI) como un pilar para reducir el riesgo. Su Hoja de Ruta de Ciencia y Tecnología propone 58 acciones, entre ellas evaluar periódicamente el estado de la ciencia. Colombia, un país con riesgo de desastres alto no había evaluado si sus capacidades, financiación o producción científica responden a las necesidades de la gestión del riesgo de desastres (GRD). Aquí se presenta la primera evaluación nacional del estado de la CTeI en GRD con énfasis en el periodo 2022 a 2026. Se encontró que Colombia tiene capacidades consolidadas, pero su conocimiento se concentra en el diagnóstico del riesgo y llega poco a los territorios. Se encontró que 41 de 92 convocatorias de Minciencias incluyeron líneas explícitas en GRD y que las demandas territoriales en GRD disminiyeron de 71, en 27 departamentos (2023–2024), a 20, en 15 departamentos (2025–2026). El país tiene 59 grupos de investigación con alta relación con la GRD, 10 especializaciones y 13 maestrías, pero ningún doctorado específico. Cerca de cuatro de cada cinco productos científicos publicados entre 2020 y 2026 se dedican al proceso de conocimiento del riesgo, especialmente en riesgo sísmico, movimientos en masa e inundaciones. Solo uno de cada diez productos comparte datos o código abierto, y cerca de siete de cada diez investigadores son hombres. Estos resultados indican que la brecha principal no son las capacidades para generar conocimiento, sino su transferencia, aplicación, apertura y territorialización. Esta línea base es reproducible, pues todas las figuras y tablas se recalculan a partir de los datos de vigilancia publicados en el repositorio. Anticipamos que sirva para repetir la evaluación periódicamente y para orientar la Estrategia de Fomento de la CTeI en GRD, las convocatorias de Minciencias y la inversión del Sistema General de Regalías.
 data_availability: |
   Todas las figuras y cifras consultan directamente, en el navegador o al renderizar el documento,
   dos libros de datos de la Estrategia de Fomento CTeI en GRD:
@@ -729,7 +729,7 @@ Esta sección presenta la primera evaluación nacional del estado de la CTeI de 
 1.  **Financiación de la ciencia de los desastres**
     1.  Financiación de la ciencia en convocatorias nacionales.
     2.  Demandas territoriales para el Sistema General de Regalías.
-2.  **Capacidades en ciencia y  tecnología**
+2.  **Capacidades en ciencia y tecnología**
     1.  Inventario de los institutos y grupos de investigación en el país.
     2.  Inventario de postgrados en GRD.
 3.  **Producción científica colombiana en GRD**
@@ -741,9 +741,10 @@ Esta sección presenta la primera evaluación nacional del estado de la CTeI de 
 
 Esta evaluación tiene una correspondencia directa o parcial en 15–18 acciones de la Hoja de Ruta de Ciencia y Tecnología (**Anexo 1**). Sin embargo, no identifica los nuevos problemas o tendencias científicas y tecnológicas que están cambiando en GRD, lo cual se abordará en la actualización del documento de líneas de investigación en GRD. Por favor consulte la metodología de la evaluación del estado en cada sección y en la sección de Anexos.
 
-# Financiación de la ciencia de los desastres 
+# Financiación de la ciencia de los desastres
 
 ## Convocatorias nacionales de CTeI
+
 Junto con los vacíos de conocimiento, las necesidades de la sociedad, y el talento humano, la financiación es uno de los motores dinamizadores de la CTeI. En Colombia está bien establecido que Minciencias y el Sistema General de Regalías constituyen la principal fuente de financiación pública para proyectos de CTeI en todas las áreas de conocimiento, incluyendo la GRD. A continuación se analiza la participación de la GRD en las convocatorias Minciencias.
 
 Durante el último cuatrienio (2022–2026), Minciencias lanzó 92 convocatorias, de las cuales 41 declaran en sus términos de referencia la posibilidad de postular proyectos o formar capital humano en temáticas asociadas a la GRD, lo que evidencia una oferta de financiación sostenida en el tiempo y diversificada hacia todas las áreas de conocimiento en GRD, no solo las ingenierías. Así, la ciencia de los desastres se ha posicionado como relevante en gran parte de las convocatorias disponibles, reflejando una creciente alineación entre la agenda de financiamiento de Minciencias y las prioridades nacionales y de los territorios. 
@@ -922,7 +923,7 @@ YEAR_COLORS = ({ 2022: colors.blueDark, 2023: colors.blue, 2024: colors.aqua, 20
 }
 ```
 
-**@tbl-financiacion-nal.** Convocatorias nacionales de CTeI relacionadas con la GRD. Tabla interactiva con opciones de búsqueda y filtros por año y columnas ordenables.
+@tbl-financiacion-nal**.** Convocatorias nacionales de CTeI relacionadas con la GRD. Tabla interactiva con opciones de búsqueda y filtros por año y columnas ordenables.
 
 Entre 2022 y 2026 existieron seis convocatorias que incorporaron líneas temáticas explícitas en gestión del riesgo de desastres (**Caja 1**), en particular las convocatorias 1045 de 2023, 51 de 2025 y la 52 de 2026 que se dirigen a atender situaciones de emergencia y desastre. 
 
@@ -935,11 +936,8 @@ Entre 2022 y 2026 existieron seis convocatorias que incorporaron líneas temáti
 - [48 de 2026](https://minciencias.gov.co/convocatorias/plan-convocatorias-asctei-2025-2026/convocatoria-la-asignacion-para-la-ciencia). Convocatoria de la Asignación para la Ciencia, Tecnología e Innovación del Sistema General de Regalías (SGR) para Proveer Soluciones de Ciencia, Tecnología e Innovación para el Aprovechamiento Sostenible de la Biodiversidad, la Productividad y el Fortalecimiento Territorial. Recursos por \$749.982.430.291
 - [976 de 2026.](https://minciencias.gov.co/convocatorias/convocatoria-colombia-inteligente-2026) Convocatoria Colombia Inteligente 2026. Recursos por \$24.000.000.000
 - [52 de 2026](https://minciencias.gov.co/convocatorias/plan-convocatorias-asctei-2025-2026/fortalecimiento-capacidades-territoriales-en). Convocatoria para el Fortalecimiento de Capacidades Territoriales en Situaciones de Emergencia. Recursos por  \$100.000.000.000
-- [54 de 2026](https://minciencias.gov.co/convocatorias/convocatoria-54-convocatoria-especial-para-la-financiacion-proyectos-para-el). Convocatoria especial para la financiación de proyectos para el fortalecimiento de las capacidades científico - tecnológicas. Recursos por  $927.591.817
-- 56 de 2026. Convocatoria de emergencia para la recuperación y generación de capacidades transformadoras, en el marco del decreto 1414 de 17 de septiembre de 2026. Recursos por  $700.000.000.000
-
-
-
+- [54 de 2026](https://minciencias.gov.co/convocatorias/convocatoria-54-convocatoria-especial-para-la-financiacion-proyectos-para-el). Convocatoria especial para la financiación de proyectos para el fortalecimiento de las capacidades científico - tecnológicas. Recursos por \$927.591.817
+- 56 de 2026. Convocatoria de emergencia para la recuperación y generación de capacidades transformadoras, en el marco del decreto 1414 de 17 de septiembre de 2026. Recursos por \$700.000.000.000
 :::
 
 No obstante, para tener la capacidad de monitorear la inversión en ciencia y tecnología en GRD como lo recomienda la Hoja de Ruta en Ciencia y Tecnología (3.1.2 y 3.1.3), se requiere conocer los proyectos relacionados con GRD financiados por las convocatorias (i.e. financiación disponible y movilizada) por medio de un sistema de información que sistematice los proyectos y sus productos. Actualmente ScienTI posee una limitada capacidad de consulta del conocimiento producido por los proyectos financiados en el país, aspecto que además limita su aprovechamiento por medio de acciones de transferencia de conocimiento y tecnología.
@@ -1083,9 +1081,10 @@ Se concluye que en el bienio 2023–2024 existió un mayor número de demandas t
 # Capacidades nacionales en ciencia y la tecnología
 
 ## Institutos y grupos de investigación
+
 Un grupo de investigación, desarrollo tecnológico o de innovación es un conjunto de personas que interactúan para investigar y generar productos de conocimiento según un plan de trabajo. Un grupo se reconoce como tal al demostrar resultados verificables derivados de proyectos y actividades de CTeI. Un centro o instituto de investigación es una organización pública, privada o mixta independiente que tiene como misión institucional desarrollar diversas actividades de investigación (básica o aplicada), con líneas de investigación declaradas y un propósito científico específico. En Colombia existen 6.322 grupos reconocidos de investigación, desarrollo tecnológico o innovación (Minciencias, 2025), así como 40 centros/institutos de investigación reconocidos como actores del SNCTeI. 
 
-Acorde a la Plataforma ScienTI de Minciencias se estima existen 59 grupos de investigación con una relación directa en GRD (Tabla 3). Los grupos corresponden a cuatro grandes áreas de conocimiento: ingeniería y tecnología (18 grupos), ciencias naturales (15 grupos), ciencias médicas y de la salud (7 grupos), ciencias sociales (7 grupos). Las ciudades con mayor cantidad de grupos son Bogotá, D.C. (20), Medellín (6), Cali (5), y Barranquilla (5). Sin embargo, es probable que una proporción significativa del conocimiento relacionado con la GRD se produzca por grupos con líneas de investigación no declaradas explícitamente a desastres en la plataforma ScienTI. Por ejemplo, el número de grupos de investigación puede ser mayor al sumar áreas relacionadas como 15 grupos en geotecnia, 7 grupos de soluciones basadas en la naturaleza, 6 grupos en astrofísica, 3 grupos en ordenamiento territorial, o alguno de los 358 grupos en salud pública citando algunas áreas. 
+Acorde a la Plataforma ScienTI de Minciencias se estima existen 59 grupos de investigación con una relación directa en GRD (Tabla 3). Los grupos corresponden a cuatro grandes áreas de conocimiento: ingeniería y tecnología (18 grupos), ciencias naturales (15 grupos), ciencias médicas y de la salud (7 grupos), ciencias sociales (7 grupos). Las ciudades con mayor cantidad de grupos son Bogotá, D.C. (20), Medellín (6), Cali (5), y Barranquilla (5). Sin embargo, es probable que una proporción significativa del conocimiento relacionado con la GRD se produzca por grupos con líneas de investigación no declaradas explícitamente a desastres en la plataforma ScienTI. Por ejemplo, el número de grupos de investigación puede ser mayor al sumar áreas relacionadas como 15 grupos en geotecnia, 7 grupos de soluciones basadas en la naturaleza, 6 grupos en astrofísica, 3 grupos en ordenamiento territorial, o alguno de los 358 grupos en salud pública citando algunas áreas.
 
 Así mismo, se identificaron 13 institutos de investigación de los cuales ocho poseen reconocimiento de Minciencias y cuatro centros de ciencia reconocidos. Estos valores pueden ser mayores entendiendo que cerca del 80% de los 40 centros/institutos de investigación y de los 155 centro de ciencia reconocidos podrían tener capacidades científicas para investigar en ciencia de los desastres (i.e., investigar en al menos uno de los ocho grupos de amenazas definidos por los Hazard Information Profiles de UNDRR-ISC (UNDRR & ISC, 2025d)). Estas capacidades muestran que desde hace más de una década en Colombia existen institutos, centros y grupos de investigación bien establecidos, altamente productivos, y con reconocimiento.
 
@@ -1470,16 +1469,15 @@ TIPO_POSTGRADO_COLORS = ({ "Especialización": colors.aqua, "Maestria": colors.b
 }
 ```
 
-**@tbl-postgrados.** Inventario de postgrados en gestión del riesgo de desastres, hoja `Postgrados`. Tabla interactiva: buscador, filtro por tipo y columnas ordenables.
+@tbl-postgrados**.** Inventario de postgrados en gestión del riesgo de desastres, hoja `Postgrados`. Tabla interactiva: buscador, filtro por tipo y columnas ordenables.
 
 # Producción científica de Colombia en GRD
 
 ## **Tamaño de la producción científica por instituciones, procesos y amenazas**
 
-Colombia ocupa el cuarto lugar entre las cinco mayores economías de latinoamérica en producción de conocimiento para la ciencia de los desastres (@fig-produccion-anual). Está bien establecido que los principales actores que generan conocimiento científico y tecnológico en Colombia son principalmente universidades (Fig. 3) y esta tendencia se mantiene desde hace 25 años. En el país existe una sólida tradición en investigación científica en GRD que se ejemplifica en el aumento de artículos científicos publicados en los últimos 25 años con cerca de 3.000 ítems. 
+Colombia ocupa el cuarto lugar entre las cinco mayores economías de latinoamérica en producción de conocimiento para la ciencia de los desastres (@fig-produccion-anual). Está bien establecido que los principales actores que generan conocimiento científico y tecnológico en Colombia son principalmente universidades (Fig. 3) y esta tendencia se mantiene desde hace 25 años. En el país existe una sólida tradición en investigación científica en GRD que se ejemplifica en el aumento de artículos científicos publicados en los últimos 25 años con cerca de 3.000 ítems.
 
 Existen investigadores bien establecidos, altamente productivos, con reconocimiento mundial y liderados por investigadores principales como Juan Carlos Reyes (Universidad de los Ándes), Julián Carrillo (Universidad Militar), y Omar Darío Cardona (Universidad Nacional de Colombia, sede Manizales), todos en riesgo sísmico. Como un reflejo de la producción científica concentrada en las universidades, la producción científica se realiza en los departamentos de Bogotá D.C., Antioquia, Atlántico, Valle del Cauca y Bolívar (@fig-top-instituciones,@fig-mapa-vigilancia).
-
 
 ```{ojs}
 //| echo: false
@@ -1771,6 +1769,7 @@ function countSiNo(rows, column) {
 ```
 
 ## Género en la producción de conocimiento
+
 Las mujeres están subrepresentadas en la infraestructura científica colombiana ([Paz & Pardo-Díaz, 2024](https://doi.org/10.1371/journal.pone.0298964)). Aquí se analizó una tabla de 252 investigadores (nombres únicos) del monitoreo de capacidades nacionales de CTeI en GRD. Este listado de nombres se considera como una lista nacional expertos en GRD que se ha empleado para los ejercicios de prospectiva en determinar las líneas de investigación en GRD. Para cada nombre se determinó el género que sugiere lingüísticamente, aplicando reglas onomásticas del español y de nombres colombianos, además de criterios para casos de origen extranjero (alemán, italiano, ruso, catalán, vasco). De los 252 nombres, 173 corresponden a género masculino (69 %) y 73 a género femenino (29 %), mientras que 6 (2 %) no pudieron clasificarse por tratarse de nombres de género ambiguo o indeterminado (@fig-genero-investigadores).
 
 ```{ojs}
@@ -1879,7 +1878,7 @@ pieChart(generoInvestigadores, GENERO_COLORS, {
 })
 ```
 
-Estos resultados sugieren una brecha de género significativa en la conformación del talento humano dedicado a la investigación en gestión del riesgo de desastres en Colombia, con una subrepresentación de mujeres —cercana a un tercio del total— frente a una mayoría masculina. Dado que esta tabla de datos nutre los ejercicios de prospectiva para definir las líneas de investigación en GRD, dicha asimetría podría traducirse en una menor incidencia de perspectivas, prioridades o enfoques metodológicos propios de investigadoras en la agenda científica del sector, así como en los espacios de decisión y liderazgo asociados a ella. 
+Estos resultados sugieren una brecha de género significativa en la conformación del talento humano dedicado a la investigación en gestión del riesgo de desastres en Colombia, con una subrepresentación de mujeres —cercana a un tercio del total— frente a una mayoría masculina. Dado que esta tabla de datos nutre los ejercicios de prospectiva para definir las líneas de investigación en GRD, dicha asimetría podría traducirse en una menor incidencia de perspectivas, prioridades o enfoques metodológicos propios de investigadoras en la agenda científica del sector, así como en los espacios de decisión y liderazgo asociados a ella.
 
 Esto plantea la necesidad de revisar los mecanismos de identificación, vinculación y visibilización de investigadoras en GRD, con miras a fortalecer la participación de las mujeres tanto en el registro de capacidades como en los procesos de formulación de la agenda nacional de CTeI en gestión del riesgo, evitando que la desigualdad observada en el talento humano se traslade a los resultados y prioridades de la política pública en la materia.
 
@@ -1909,11 +1908,11 @@ pat_min, pat_max = fp(_cls["pct"].iloc[0]), fp(_cls["pct"].iloc[-1])
 pat_G01V1, pat_G08B, pat_A62B = (fp(_cls.loc[c, "pct"]) for c in ("G01V1", "G08B", "A62B"))
 ```
 
-Acorde con el Modelo de Reconocimiento y Medición de Grupos de Investigación e Investigadores de Minciencias (2024), las patentes son productos de la Tipología 1 o de generación de conocimiento, no Tipología 2 o productos de desarrollo tecnológico e innovación (Ver Anexo 3). La producción de patentes en GRD relacionadas con sistemas de alerta temprana, materiales y estructuras resistentes a sismos, dispositivos de extinción de incendios, obras de control hidráulico y equipos de rescate, constituyen una fuente de conocimiento que puede incidir en la reducción de pérdidas humanas y económicas asociadas a desastres, y determina la autonomía de un país frente a proveedores externos en momentos críticos de respuesta y reconstrucción. 
+Acorde con el Modelo de Reconocimiento y Medición de Grupos de Investigación e Investigadores de Minciencias (2024), las patentes son productos de la Tipología 1 o de generación de conocimiento, no Tipología 2 o productos de desarrollo tecnológico e innovación (Ver Anexo 3). La producción de patentes en GRD relacionadas con sistemas de alerta temprana, materiales y estructuras resistentes a sismos, dispositivos de extinción de incendios, obras de control hidráulico y equipos de rescate, constituyen una fuente de conocimiento que puede incidir en la reducción de pérdidas humanas y económicas asociadas a desastres, y determina la autonomía de un país frente a proveedores externos en momentos críticos de respuesta y reconstrucción.
 
 La producción de patentes revela dónde se concentra el esfuerzo inventivo, qué actores lo lideran y qué tan dependiente es un país del conocimiento generado en el exterior. Analizar sistemáticamente el registro de patentes vinculadas a la GRD permite identificar debilidades y fortalezas nacionales, orientar recursos de CTeI hacia los subcampos rezagados, y valorar si el país construye capacidades propias o si importa soluciones ya desarrolladas por otros. Sin embargo, un inventario de productos de Tipología 2 debe desarrollarse a futuro.
 
-Se consultaron patentes asociadas a códigos de la Clasificación Internacional de Patentes (International Patent Classification, IPC; [OMPI, s.f.](https://ipcpub.wipo.int/)) en el Sistema de Información de Propiedad Industrial (SIPI) (ver Anexo 6). Entre 2020 y 2025 se presentaron 212 solicitudes de patentes (126 con titular colombiano). Se encontró que el desarrollo de tecnologías en Colombia es liderado por universidades, en línea con el patrón ya identificado para la producción científica en GRD. El registro de patentes muestra también una participación activa de la industria privada nacional. Del total de `{python} pat_total` patentes relevantes identificadas en SIPI para las `{python} pat_n_clases` clases IPC genéricas más asociadas a GRD, el `{python} pat_pct` (`{python} pat_co`) tiene titular colombiano (@tbl-patentes). 
+Se consultaron patentes asociadas a códigos de la Clasificación Internacional de Patentes (International Patent Classification, IPC; [OMPI, s.f.](https://ipcpub.wipo.int/)) en el Sistema de Información de Propiedad Industrial (SIPI) (ver Anexo 6). Entre 2020 y 2025 se presentaron 212 solicitudes de patentes (126 con titular colombiano). Se encontró que el desarrollo de tecnologías en Colombia es liderado por universidades, en línea con el patrón ya identificado para la producción científica en GRD. El registro de patentes muestra también una participación activa de la industria privada nacional. Del total de `{python} pat_total` patentes relevantes identificadas en SIPI para las `{python} pat_n_clases` clases IPC genéricas más asociadas a GRD, el `{python} pat_pct` (`{python} pat_co`) tiene titular colombiano (@tbl-patentes).
 
 Universidades EAFIT, del Valle, EIA, de la Costa y de Medellín concentran buena parte de esa producción, junto con empresas privadas nacionales como Ecopetrol S.A., Cementos Argos S.A., Interconexión Eléctrica S.A. E.S.P. y numerosas S.A.S. de base tecnológica más pequeñas. Esta participación privada no es homogénea, ya que por ejemplo los instrumentos de prospección sísmica (G01V1) son dominados por multinacionales petroleras y la titularidad colombiana cae al `{python} pat_G01V1`, mientras que en sistemas de alarma y señalización (G08B) y en equipos de rescate y protección personal (A62B) alcanza el `{python} pat_G08B` y el `{python} pat_A62B`, respectivamente, impulsada principalmente por universidades y micro y pequeñas empresas más que por grandes compañías. El patrón sugiere que la tecnología colombiana se concentra en soluciones de menor intensidad de capital, dejando los subcampos más especializados en manos extranjeras.
 
@@ -1982,9 +1981,378 @@ print("\n".join(["| Clase IPC | Total | Colombianas | % Colombianas |", "|:---|-
 
 Un hallazgo metodológico relevante para la vigilancia tecnológica futura es que 20 titulares que en el listado inicial de SIPI aparecían como colombianos corresponden en realidad a apoderados o contactos locales de solicitantes extranjeros, lo que subraya la necesidad de verificar el campo "Solicitante(s)", y no solo el campo "Titular", para no sobreestimar la capacidad tecnológica nacional en futuros ejercicios de este tipo.
 
+## **Tecnologías emergentes y señales débiles**
+
+```{python}
+#| echo: false
+# Señales de tecnologías y métodos emergentes, calculadas en cada render desde
+# `Vigilancia-CTeI` (títulos, palabras clave y objetivos) y `Vigilancia_Patentes` (títulos).
+# Cada término se busca con una expresión regular en inglés y español; un producto cuenta una
+# vez por término aunque lo mencione varias veces.
+import re
+
+EMERG_YEARS = list(range(2020, 2027))
+EMERG_TERMS = [
+    # (etiqueta, patrón en publicaciones, patrón en títulos de patentes o None)
+    ("Aprendizaje automático (*machine learning*)", r"machine learning|aprendizaje autom[aá]tico|random forest|xgboost|support vector", r"aprendizaje autom"),
+    ("Aprendizaje profundo y redes neuronales", r"deep learning|neural network|aprendizaje profundo|redes? neuronal", r"red(?:es)? neuronal"),
+    ("Inteligencia artificial (mención general)", r"artificial intelligence|inteligencia artificial", r"inteligencia artificial"),
+    ("Sensores remotos y satélites", r"remote sensing|teledetecci[oó]n|percepci[oó]n remota|satellite|sat[eé]lite|sentinel|landsat|modis", r"sat[eé]lit"),
+    ("Radar de apertura sintética (SAR, InSAR)", r"\binsar\b|\bsar\b|synthetic aperture|radar de apertura", r"radar"),
+    ("Drones (UAV)", r"\buavs?\b|\bdrones?\b|\bdron\b|unmanned aerial|no tripulad", r"\bdron|no tripulad"),
+    ("Internet de las cosas y redes de sensores", r"\biot\b|internet of things|internet de las cosas|wireless sensor|sensores inal[aá]mbricos", r"inal[aá]mbric|\bgsm\b|internet de las cosas"),
+    ("Sistemas de alerta temprana", r"early warning|alerta temprana", r"alerta temprana|alerta s[ií]smica|alarma s[ií]smica|(?:alerta|alarma)\w*\s.*(?:s[ií]smic|inundaci|tsunami|terremoto|desliz)"),
+    ("Proyecciones climáticas (CMIP)", r"\bcmip\d?\b", None),
+    ("Soluciones basadas en la naturaleza", r"nature-based|basadas? en la naturaleza", None),
+    ("Gemelos digitales", r"digital twin|gemelos? digital", r"gemelo digital"),
+    ("LiDAR", r"\blidar\b", r"\blidar\b"),
+    # Tecnologías que la agenda internacional ya señala (UNDRR, UIT, OMM).
+    ("IA generativa y modelos de lenguaje", r"generative (?:ai|artificial)|large language model|\bllms?\b|chatgpt|\bgpt-?\d|ia generativa|inteligencia artificial generativa|modelos? (?:grandes? )?de lenguaje", r"generativ|modelo de lenguaje"),
+    # Una tupla exige que coincidan todos sus patrones: método de IA + pronóstico + variable hidrometeorológica.
+    ("Modelos de IA para pronóstico hidrometeorológico",
+     (r"machine learning|deep learning|neural network|\blstm\b|random forest|xgboost|artificial intelligence|aprendizaje (?:autom|profundo)|redes? neuronal|inteligencia artificial|graphcast|pangu|fourcastnet|gencast|\baifs\b",
+      # La palabra de pronóstico debe estar a menos de tres palabras de la variable pronosticada;
+      # se excluye el nombre del modelo numérico WRF (Weather Research and Forecasting).
+      r"(?:weather(?! research and forecasting)|rainfall|precipitation|streamflow|discharge|water level|flood\w*|flow|lluvias?|precipitaci[oó]n|caudal\w*|nivel(?:es)? del? agua|inundaci\w+)\s+(?:\w+\s+){0,2}(?:forecast|nowcast|predict)\w*"
+      r"|(?:forecast|nowcast|predict|pron[oó]stic|predicci[oó]n)\w*\s+(?:\w+\s+){0,3}(?:weather|rainfall|precipitation|streamflow|discharge|water level|flood\w*|extreme flows|lluvias?|precipitaci[oó]n|caudal\w*|nivel(?:es)? del? agua|inundaci\w+|tiempo atmosf)"), None),
+    ("Ciencia ciudadana y redes sociales", r"citizen science|ciencia ciudadana|crowdsourc|social media|twitter|facebook|volunteered geographic|redes sociales digitales|medios sociales", r"redes sociales|crowdsourc"),
+    ("Realidad extendida (virtual y aumentada)", r"virtual reality|augmented reality|mixed reality|extended reality|realidad (?:virtual|aumentada|mixta|extendida)|metavers", r"realidad (?:virtual|aumentada)"),
+    ("5G y nuevas redes de comunicación", r"\b5g\b|\b6g\b|lorawan|cell broadcast|difusi[oó]n celular|satellite communication|comunicaci[oó]n(?:es)? satelital", r"\b5g\b|lorawan"),
+    # Tecnologías y métodos adicionales sugeridos al contrastar la hoja con la agenda internacional.
+    ("Riesgo compuesto y en cascada", r"compound (?:events?|risks?|floods?|hazards?|extremes?)|cascading|in cascade|riesgos? (?:compuestos?|en cascada|sist[eé]micos?)|systemic risk|efectos? en cascada", None),
+    ("Sensado distribuido de bajo costo (alerta sísmica temprana, sensores MEMS, teléfonos, fibra óptica)",
+     r"earthquake early warning|alerta s[ií]smica temprana|low-cost (?:sensors?|seismometers?|instruments?|monitoring)|sensores? de bajo costo|\bmems\b|raspberry|arduino|smartphones?|crowdsens|myshake"
+     r"|distributed acoustic sensing|fibra [oó]ptica|optical fib|fib(?:er|re) optic",
+     # En patentes no se busca «fibra óptica»: los títulos que la mencionan son de sensores de pozos petroleros.
+     r"bajo costo|alerta s[ií]smica temprana"),
+    ("IA explicable e informada por la física (XAI, SHAP, PINN)", r"explainab|\bxai\b|\bshap\b|interpretable (?:machine|models?|ai)|physics-informed|\bpinns?\b|inteligencia artificial explicable", None),
+    ("Modelos fundacionales de observación de la Tierra (Prithvi)", r"foundation models?|prithvi|modelos? fundacional", None),
+    ("Financiamiento del riesgo (seguros paramétricos, bonos catastróficos)", r"parametric insurance|seguros? param[eé]tric|catastrophe bonds?|\bcat bonds?|bonos? catastr|disaster risk financ|financiaci[oó]n del riesgo|protecci[oó]n financiera", None),
+    ("Atribución de eventos extremos", r"(?:event|extreme|climate)[- ]attribution|attribution (?:of|to) (?:extreme|the (?:event|extreme)|climate change|anthropogenic)|atribuci[oó]n (?:de|del) (?:eventos|cambio clim)", None),
+    ("Impresión 3D y materiales nuevos (fabricación aditiva, autorreparables, madera laminada)",
+     r"3d[- ]print|impresi[oó]n 3d|additive manufactur|fabricaci[oó]n aditiva|self-healing|autorrepar|cross-laminated|madera laminada|shape memory alloy|memoria de forma",
+     r"impresi[oó]n 3d|autorrepar|madera laminada|memoria de forma"),
+    # Cuatro áreas de aplicación (filas compuestas: un producto cuenta si menciona cualquiera de sus tecnologías).
+    ("Reconstrucción digital y evaluación de daños (BIM, gemelos digitales, monitoreo estructural, daños con IA o drones)",
+     r"\bbim\b|building information model|digital twin|gemelos? digital|structural health monitoring|monitoreo de (?:la )?salud estructural"
+     r"|(?:damage|daño)[^.]{0,60}(?:\buavs?\b|drones?|\bdron\b|deep learning|machine learning|convolutional|aprendizaje)"
+     r"|(?:\buavs?\b|drones?|\bdron\b|deep learning|machine learning|convolutional|aprendizaje)[^.]{0,60}(?:damage|daño)",
+     r"\bbim\b|monitoreo estructural|salud estructural"),
+    ("Evaluación del riesgo con IA y datos abiertos (exposición, huellas de edificios, OpenStreetMap, OpenQuake, CAPRA)",
+     r"(?:exposure|exposici[oó]n)[^.]{0,80}(?:machine learning|deep learning|footprint|openstreetmap|aprendizaje)|building footprint|huellas? de (?:edificios|edificaciones)"
+     r"|openstreetmap|openquake|\bcapra\b|global dynamic exposure", None),
+    ("Sistemas de información en la nube e interoperables (Earth Engine, cubos de datos, datos abiertos, FAIR)",
+     r"google earth engine|cloud computing|computaci[oó]n en la nube|data cubes?|cubos? de datos|open data|datos abiertos|fair principles|principios fair"
+     r"|interoperab|spatial data infrastructure|infraestructura de datos espaciales|geoportal|big data|macrodatos", None),
+    ("Flujos de trabajo reproducibles (código abierto, GitHub, Jupyter, contenedores)",
+     r"github|gitlab|open[- ]source (?:code|software|tool)|c[oó]digo abierto|software libre|\bjupyter\b|docker|containeriz|reproducib|snakemake|workflow manag", None),
+]
+
+_e = _df_vig[_df_vig["AÑO"].between(EMERG_YEARS[0], EMERG_YEARS[-1])].copy()
+_e_txt = (
+    _e[["TITULO", "TITULO-ESP", "Keywords", "OBJECTIVE", "OBJETIVO"]]
+    .fillna("").astype(str).agg(" ".join, axis=1).str.lower()
+)
+_e_n_anio = _e["AÑO"].value_counts().reindex(EMERG_YEARS, fill_value=0)
+_p1, _p2 = EMERG_YEARS[:3], EMERG_YEARS[3:]          # 2020–2022 frente a 2023–2026
+_n1, _n2 = _e_n_anio[_p1].sum(), _e_n_anio[_p2].sum()
+
+_pt = _pat["Título"].fillna("").str.lower()
+_pat_anio = pd.to_numeric(_pat["Fecha"].astype(str).str.extract(r"(\d{4})")[0], errors="coerce")
+_pat_rec = _pat_anio >= 2016
+
+def _tasa(x: float) -> str:
+    return f"{x:.1f}".replace(".", ",")
+
+def _senal(serie, t1, t2) -> str:
+    """Clasificación operativa inspirada en los atributos de Rotolo et al. (2015)."""
+    total, anios = int(serie.sum()), int((serie > 0).sum())
+    if total == 0:
+        return "Ausente"
+    if total < 10 or anios < 3:
+        return "Señal débil"
+    if t1 == 0 or t2 >= 1.5 * t1:
+        return "Emergente"
+    if t2 <= t1 / 1.5:
+        return "Decreciente"
+    return "Estable"
+
+_emerg_rows = []
+for etiqueta, pat_pub, pat_pat in EMERG_TERMS:
+    pats_pub = pat_pub if isinstance(pat_pub, tuple) else (pat_pub,)
+    m = pd.concat([_e_txt.str.contains(x, regex=True) for x in pats_pub], axis=1).all(axis=1)
+    serie = _e.loc[m, "AÑO"].value_counts().reindex(EMERG_YEARS, fill_value=0)
+    t1 = serie[_p1].sum() / _n1 * 100 if _n1 else 0
+    t2 = serie[_p2].sum() / _n2 * 100 if _n2 else 0
+    if pat_pat:
+        mp = _pt.str.contains(pat_pat, regex=True)
+        pats = f"{int(mp.sum())} ({int((mp & _pat_rec).sum())})"
+    else:
+        pats = "–"
+    _emerg_rows.append(dict(
+        termino=etiqueta, serie=serie, total=int(serie.sum()), t1=t1, t2=t2,
+        anios=int((serie > 0).sum()), patentes=pats, senal=_senal(serie, t1, t2),
+    ))
+
+_emerg_df = pd.DataFrame(_emerg_rows)
+emerg_n_pub = _n(len(_e))
+emerg_n_terms = len(EMERG_TERMS)
+def _lista(terminos) -> str:
+    """Lista en español («a, b y c»), sin el paréntesis y en minúscula salvo siglas (LiDAR)."""
+    t = [re.sub(r" \(.*\)", "", x) for x in terminos]
+    t = [x if x[:2].isupper() or x.startswith("LiDAR") else x[0].lower() + x[1:] for x in t]
+    return t[0] if len(t) == 1 else ", ".join(t[:-1]) + " y " + t[-1] if t else "ninguno"
+
+_emerg_tec = _emerg_df.iloc[:-4]  # las cuatro últimas filas (áreas de aplicación) se describen aparte
+emerg_emergentes = _lista(_emerg_tec.loc[_emerg_tec["senal"] == "Emergente", "termino"].tolist())
+emerg_debiles = _lista(_emerg_tec.loc[_emerg_tec["senal"].isin(["Señal débil", "Ausente"]), "termino"].tolist())
+emerg_pat_examen = int(_pat["Estado"].astype(str).str.strip().eq("Bajo Examen de Fondo").sum())
+_row = lambda t: _emerg_df.set_index("termino").loc[t]
+emerg_ml_t1, emerg_ml_t2 = (_tasa(_row(EMERG_TERMS[0][0])[k]) for k in ("t1", "t2"))
+emerg_dron_total = int(_row("Drones (UAV)")["total"])
+emerg_areas = "; ".join(
+    f"{_lista([r['termino']])}, {r['senal'].lower()} ({r['total']} productos)" for r in _emerg_rows[-4:]
+)
+emerg_gemelo_total = int(_row("Gemelos digitales")["total"])
+```
+
+Entre 2016 y 2026, la prospectiva en ciencia de los desastres transitó de establecer agendas de investigación hacia explorar futuros alternativos, con horizontes de tiempo más largos y con mayor participación social. Por ejemplo, la Hoja de Ruta de Ciencia y Tecnología del Marco de Sendai ([UNDRR, 2016](https://www.preventionweb.net/files/65131_file.pdf)) apunta a 2030. Otros ejercicios como la evaluación nacional de riesgos de Finlandia ([Ministerio del Interior de Finlandia, 2023](#0)) tiene un horizonte hasta 2050 o 2070 e incorporaron a jóvenes y a la sociedad. En las Américas, un ejercicio cercano a la prospectiva es el reporte especial de UNDRR sobre el uso de la tecnología para la reducción del riesgo de desastres ([UNDRR, 2025a](#0)).
+
+El análisis de tecnologías emergentes y señales débiles es una etapa de la prospectiva de CTeI que sigue al análisis de tendencias científicas y tecnológicas. Mientras el análisis de tendencias describe patrones ya consolidados, esta etapa busca tecnologías en etapa temprana, descubrimientos con alto potencial y áreas de crecimiento rápido, mediante el escaneo sistemático del horizonte (*horizon scanning*) en busca de señales tempranas de cambio ([Amanatidou et al., 2012](https://doi.org/10.1093/scipol/scs017); [Cuhls, 2020](https://doi.org/10.1002/ffo2.23)).
+
+Una señal débil es un indicio todavía escaso y ambiguo de un cambio con el potencial de ganar importancia ([Rossel, 2012](https://doi.org/10.1016/j.futures.2011.10.005)). Para decidir qué cuenta como tecnología emergente se aplcian los cinco atributos propuestos por Rotolo et al. ([2015](https://doi.org/10.1016/j.respol.2015.06.006)): novedad radical, crecimiento relativamente rápido, coherencia en el tiempo, impacto potencial alto, e incertidumbre y ambigüedad. En la práctica, el análisis combina la bibliometría y el análisis de patentes con la minería de textos, que permite procesar grandes volúmenes de documentos ([Kayser y Blind, 2017](https://doi.org/10.1016/j.techfore.2016.10.017)), la detección automatizada de temas y tendencias con inteligencia artificial ([Mühlroth y Grottke, 2022](https://doi.org/10.1109/TEM.2020.2989214)) y el cruce de patentes con otras fuentes para seguir la evolución de una tecnología ([Li et al., 2019](https://doi.org/10.1016/j.techfore.2018.06.004)). Sus resultados no son conclusiones, sino insumos para la consulta a expertos y la construcción de escenarios, donde se decide si una señal merece prioridad (Cuhls, 2020).
+
+En el ámbito internacional, la Plataforma Global para la Reducción del Riesgo de Desastres de 2025 presentó las tecnologías emergentes, en particular la inteligencia artificial, como aceleradores de la implementación del Marco de Sendai, con énfasis en su uso ético, el acceso y la inclusión de las comunidades de última milla ([Romero Torres, s.f.](https://mromerot.github.io/web/grd/cienciaytecnologia/cienciaytecnologia.html)).
+
+El *Reporte especial sobre el uso de tecnología para la reducción del riesgo de desastres* de UNDRR ([2025a](https://www.undrr.org/publication/special-report-use-technology-disaster-risk-reduction)) dedica capítulos a la inteligencia artificial y el aprendizaje automático, incluida la inteligencia artificial generativa, y a las redes sociales como plataformas de comunicación y coordinación, y documenta el uso de drones para estimar con rapidez la magnitud de los daños. El informe reconoce los avances en observación de la Tierra, sistemas de alerta temprana y análisis de amenazas, pero concluye que la tecnología por sí sola no puede resolver todos los retos de la reducción del riesgo, que el potencial transformador de la inteligencia artificial y el aprendizaje automático dependerá de que se conjuguen con los aspectos socioeconómicos, culturales y de infraestructura, y que acelerar el procesamiento de datos no convierte a una tecnología en una mejor herramienta de evaluación del riesgo si no se desarrollan las capacidades para interpretar sus resultados.
+
+En la misma línea, el informe sobre inteligencia artificial de la iniciativa Alertas Tempranas para Todos ([UIT et al., 2026](https://www.itu.int/en/ITU-D/Emergency-Telecommunications/Pages/Publications/ai-ew4all-report.aspx)) evalúa sus aplicaciones en los cuatro pilares de los sistemas de alerta temprana multiamenaza (conocimiento del riesgo; detección, monitoreo y pronóstico; difusión de alertas; y preparación para la respuesta) y la entiende como una tecnología habilitante, que aumenta la velocidad, la escala y la capacidad de análisis, pero depende de instituciones sólidas, marcos de gobernanza y conocimiento experto.
+
+Entre sus aplicaciones destaca los modelos de pronóstico del tiempo basados en inteligencia artificial, como GraphCast, Pangu-Weather o el AIFS que el Centro Europeo de Previsiones Meteorológicas a Plazo Medio ya opera junto a su sistema tradicional, el pronóstico inmediato (*nowcasting*), la inteligencia artificial generativa y los modelos de lenguaje, y el análisis de redes sociales. Advierte, además, que los vacíos en los datos locales y de estaciones en tierra, sobre todo en las regiones vulnerables, limitan la validación y pueden sesgar los resultados, por lo que la supervisión humana debe seguir siendo central en sistemas que operan en contextos donde está en juego la vida.
+
+La OMM ([2023](https://wmo.int/resources/meteoworld/meteoworld-december-2023/harnessing-emerging-technologies-disaster-risk-reduction)) agrega los drones (cartografía de amenazas con imágenes de alta resolución y localización de sobrevivientes con imágenes térmicas), los sensores de internet de las cosas combinados con sensores remotos, los gemelos digitales, la realidad extendida, la inteligencia artificial generativa y las redes 5G. En la literatura científica, Sun et al. ([2020](https://doi.org/10.1007/s11069-020-04124-3)) revisaron las aplicaciones de la inteligencia artificial en la mitigación, la preparación, la respuesta y la recuperación, y el informe regional de UNDRR sobre el estado de la ciencia y la tecnología en Asia-Pacífico destaca la integración de inteligencia artificial, sistemas de información geográfica e internet de las cosas en los sistemas de alerta temprana (UNDRR, 2024b).
+
+Para cuatro áreas de aplicación, la literatura reciente señala además: en la reconstrucción tras un terremoto, los gemelos digitales basados en BIM alimentados con imágenes de drones para evaluar la seguridad de los edificios ([Levine y Spencer, 2022](https://doi.org/10.3390/s22030873)) y otras tecnologías digitales avanzadas en las fases de la reconstrucción ([Rawat et al., 2024](https://doi.org/10.3390/buildings14113367)); en la evaluación del riesgo, la caracterización de las edificaciones expuestas con datos abiertos e inteligencia artificial ([Bhuyan et al., 2023](https://doi.org/10.1007/s11069-022-05612-4)); en los sistemas de información, los cubos de datos interoperables y las plataformas en la nube ([OGC, 2021](https://www.ogc.org/initiatives/gdc/)); y en los flujos de trabajo, los contenedores que empaquetan el entorno de cómputo para que un modelo pueda reproducirse ([Choi et al., 2023](https://doi.org/10.1016/j.envsoft.2023.105760)). Este conjunto de tecnologías sirve como referencia externa para contrastar la producción colombiana.
+
+Para identificar señales en Colombia se buscaron `{python} emerg_n_terms` tecnologías y métodos de esa lista en los títulos, palabras clave y objetivos de `{python} emerg_n_pub` productos de la hoja `Vigilancia-CTeI` publicados entre 2020 y 2026, y en los títulos de las patentes de la hoja `Vigilancia_Patentes` (@tbl-emergentes). Con el criterio operativo de la tabla, se comportan como emergentes: `{python} emerg_emergentes`. El aprendizaje automático, por ejemplo, pasó de `{python} emerg_ml_t1` a `{python} emerg_ml_t2` productos por cada 100 entre 2020–2022 y 2023–2026.
+
+En cambio, `{python} emerg_debiles` aparecen como señales débiles o están ausentes: los drones, que la OMM señala como herramienta de cartografía y respuesta, aparecen en `{python} emerg_dron_total` productos, y los gemelos digitales en `{python} emerg_gemelo_total`. Las filas marcadas con † agrupan las tecnologías de cada área de aplicación; con los datos actuales sus resultados son: `{python} emerg_areas`. En patentes la señal es aún más tenue, porque los títulos casi no mencionan estas tecnologías; los `{python} emerg_pat_examen` expedientes en estado «Bajo Examen de Fondo» son la frontera más reciente y conviene revisarlos uno a uno.
+
+```{python}
+#| echo: false
+#| output: asis
+#| label: tbl-emergentes
+#| tbl-cap: "**Señales de tecnologías y métodos emergentes en la producción colombiana en GRD, 2020–2026.** Número de productos de la hoja `Vigilancia-CTeI` que mencionan cada término, en inglés o en español, en el título, las palabras clave o el objetivo; un producto cuenta una vez por término y puede contar en varios términos. El año 2020 está incompleto en la hoja. Metodología: (1) *Crecimiento*: tasa por cada 100 productos en 2020–2022 frente a 2023–2026, para descontar el aumento del total de registros. (2) *Atributos de Rotolo et al. (2015)*: la novedad y la coherencia se aproximan con los años con presencia, y el crecimiento con el cambio de tasa. La columna Señal aplica esta regla: «Emergente» si el término suma 10 o más productos, aparece en al menos 3 años y su tasa crece 50 % o más; «Señal débil» si suma menos de 10 productos o aparece en menos de 3 años; «Estable» o «Decreciente» en los demás casos. El impacto y la incertidumbre no se evalúan porque la hoja no registra citas. (3) *Contraste internacional*: los términos se eligieron entre las tecnologías que señalan UNDRR (2025a), UIT et al. (2026) y la OMM (2023), de modo que un término ausente o débil indica una brecha frente a la agenda internacional; las siete filas marcadas con ‡ amplían esa lista con tecnologías y métodos que la literatura reciente señala como emergentes; y las cuatro filas marcadas con † agrupan, por área de aplicación, las tecnologías que señalan Levine y Spencer (2022) y Rawat et al. (2024) para la reconstrucción, Bhuyan et al. (2023) para la evaluación del riesgo, OGC (2021) para los sistemas de información y Choi et al. (2023) para los flujos reproducibles. (4) *Patentes*: títulos de la hoja `Vigilancia_Patentes` (seis clases IPC consultadas en SIPI) que mencionan el término, en total y, entre paréntesis, desde 2016; «–» indica que el término no aplica a patentes. Las filas están agrupadas por señal y, dentro de cada grupo, ordenadas por número de productos; el color de fondo distingue las señales: verde, emergente; azul, estable; naranja, decreciente; amarillo, señal débil; gris, ausente. Fuentes: hojas `Vigilancia-CTeI` y `Vigilancia_Patentes`, conteo vigente al renderizar el cuaderno."
+_hdr = ["Término", *map(str, EMERG_YEARS), "Total", "Por 100 (2020–22)", "Por 100 (2023–26)", "Años con presencia", "Patentes (desde 2016)", "Señal"]
+_lines = ["| " + " | ".join(_hdr) + " |", "|:---|" + "---:|" * (len(_hdr) - 3) + ":---|:---|"]
+# Filas agrupadas por señal (y, dentro de cada señal, por número de productos), con un color de fondo por clase.
+# † = filas por área de aplicación (las cuatro últimas de EMERG_TERMS); ‡ = las siete filas agregadas al
+# contrastar con la agenda internacional (de «Riesgo compuesto» a «Impresión 3D»).
+_ORDEN_SENAL = ["Emergente", "Estable", "Decreciente", "Señal débil", "Ausente"]
+_COLOR_SENAL = {"Emergente": "#d9f0d3", "Estable": "#dbe9f6", "Decreciente": "#fde0c5",
+                "Señal débil": "#fff3c4", "Ausente": "#eeeeee"}
+_n_terms = len(_emerg_rows)
+_marca = {i: " †" for i in range(_n_terms - 4, _n_terms)}
+_i0 = next(i for i, r in enumerate(_emerg_rows) if r["termino"].startswith("Riesgo compuesto"))
+_marca.update({i: " ‡" for i in range(_i0, _i0 + 7)})
+_orden = sorted(range(_n_terms), key=lambda i: (_ORDEN_SENAL.index(_emerg_rows[i]["senal"]), -_emerg_rows[i]["total"]))
+_css = []
+for pos, i in enumerate(_orden, start=1):
+    r = _emerg_rows[i]
+    _lines.append("| " + " | ".join([r["termino"] + _marca.get(i, ""), *(str(int(r["serie"][y])) for y in EMERG_YEARS), str(r["total"]),
+                                     _tasa(r["t1"]), _tasa(r["t2"]), str(r["anios"]), r["patentes"], r["senal"]]) + " |")
+    _css.append(f"#tbl-emergentes tbody tr:nth-child({pos}) td {{ background-color: {_COLOR_SENAL[r['senal']]}; color: #1a1a1a; }}")
+print("\n".join(_lines))
+print("\n```{=html}\n<style>\n" + "\n".join(_css) + "\n</style>\n```")
+```
+
+Estos resultados deben leerse como señales y no como tendencias confirmadas. La hoja `Vigilancia-CTeI` es una recopilación hecha mes a mes de la producción con afiliación colombiana, de modo que un aumento puede reflejar también un mayor esfuerzo de búsqueda; los conteos por término son pequeños; y faltan dos de los cinco atributos de Rotolo et al. (2015), el impacto y la incertidumbre, que requieren enriquecer los registros por DOI con bases bibliográficas como OpenAlex.
+
+Aun así, el contraste con la agenda internacional sugiere que la investigación colombiana en GRD incorpora con rapidez los métodos de análisis de datos, como el aprendizaje automático y el radar satelital, sobre todo en el conocimiento del riesgo, pero explora poco las tecnologías de monitoreo y respuesta en campo, como los drones, el internet de las cosas y los gemelos digitales. Estas brechas son candidatas naturales para consultar a expertos, lo cual es la siguiente etapa de un ejercicio de prospectiva.
+
+En el proceso de manejo de desastres la respuesta humanitaria va por delante de la investigación. Es decir, las dos tendencias mundiales más fuertes, la acción anticipatoria y las transferencias monetarias, ya funcionan en el país, como lo muestran el protocolo de acción temprana de la Cruz Roja Colombiana frente a El Niño en Tolima y Cesar ([FICR, 2026](https://www.ifrc.org/es/articulo/actuar-antes-crisis-cruz-roja-colombiana-combina-ciencia-y-anticipacion-frente-al-fenomeno)) y el piloto de acción anticipatoria del PNUD en Norte de Santander, Putumayo, Valle del Cauca y Vichada, financiado por ECHO ([PNUD, s.f.](https://www.undp.org/es/node/368571)), pero no tienen ningún producto científico detectado. La investigación nacional se concentra en logística, optimización y salud. La señal emergente propia puede ser la doble afectación que es el cruce entre desastres y conflicto armado, que es coherente con el nexo humanitario-desarrollo-paz.
+
+```{python}
+#| echo: false
+# Motores de cambio (megatendencias): conteo en Vigilancia-CTeI con el mismo método de la tabla de
+# tecnologías emergentes (título, palabras clave y objetivo; tasa por cada 100 productos por periodo).
+JRC = "[JRC, s.f.](https://knowledge4policy.ec.europa.eu/Foresight/Tool/Megatrends-Hub_en)"
+WEF = "[WEF, 2026](https://www.weforum.org/publications/global-risks-report-2026/in-full/global-risks-report-2026-key-findings/)"
+STA = "[Stauffer et al., 2023](https://council.science/publications/hazards-with-escalation-potential-governing-the-drivers-of-global-and-existential-catastrophes-2)"
+GAR = "[UNDRR, 2025b](https://www.undrr.org/gar/gar2025)"
+MOTORES = [
+    # (motor, megatendencia del JRC, qué señalan las fuentes globales, patrón en Vigilancia-CTeI)
+    ("Cambio climático", "Cambio climático y degradación ambiental",
+     f"Los tres primeros riesgos a diez años son ambientales: clima extremo, pérdida de biodiversidad y cambio crítico en los sistemas terrestres ({WEF}); amplifica otras amenazas ({STA})",
+     r"climate change|cambio clim[aá]tico|global warming|calentamiento global|climate projection|proyecciones? clim"),
+    ("Urbanización", "Urbanización continua", f"Concentra la exposición y genera asentamientos informales ({JRC})",
+     r"urbani[sz]|urban growth|crecimiento urbano|informal settlement|asentamientos? informal|urban expansion|expansi[oó]n urbana"),
+    ("Demografía y migración", "Desequilibrios demográficos crecientes; importancia creciente de la migración",
+     f"Envejecimiento, desequilibrios entre regiones y movilidad humana ({JRC})",
+     r"demograph|demogr[aá]f|population growth|crecimiento poblacional|ageing|aging population|envejecimiento|older adults|adultos? mayores|migrant|migrante|human mobility|movilidad humana|displaced (?:people|persons|population)|desplazad|refugee|refugiad"),
+    ("Economía", "Influencia creciente del Este y del Sur; consumo creciente",
+     f"La confrontación geoeconómica es el primer riesgo de 2026 ({WEF}); financiar la resiliencia es rentable ({GAR})",
+     r"economic (?:loss|losses|impacts?|costs?|growth|development|sectors?|activit)|p[eé]rdidas? econ[oó]mic|impactos? econ[oó]mic|costos? econ[oó]mic|cost-benefit|costo-beneficio|\bgdp\b|\bpib\b|macroeconom"),
+    ("Desigualdad", "Desigualdades crecientes", f"Séptimo riesgo en las perspectivas a dos y a diez años ({WEF})",
+     r"inequalit|desigualdad|inequit|inequidad|poverty|pobreza|marginali|social vulnerability|vulnerabilidad social|intersectional|interseccional"),
+    ("Infraestructura crítica", "Sin megatendencia propia; ligada a la escasez de recursos",
+     f"Las amenazas con potencial de escalamiento afectan varios sistemas a la vez y superan la capacidad de respuesta ({STA})",
+     r"critical infrastructure|infraestructura cr[ií]tica|lifelines?|l[ií]neas? vitales|power (?:grid|system)|red el[eé]ctrica|sistema el[eé]ctrico|\bbridges?\b|\bpuentes?\b|road network|red vial|water supply|acueducto|\bhospital|\bdams?\b|\bpresas?\b|represa"),
+    ("Salud", "Cambios en los desafíos de salud", f"Pandemias, enfermedades emergentes y efectos del clima en la salud ({JRC})",
+     r"(?<!structural )\bhealth\b|\bsalud\b(?! estructural)|epidemi|pandemi|covid|disease|enfermedad|dengue|malaria|mortality|mortalidad"),
+    ("Gobernanza", "Influencia creciente de nuevos sistemas de gobierno; cambio del paradigma de seguridad",
+     f"Los sistemas actuales están hechos para eventos de frecuencia conocida, no para los peores escenarios ({STA})",
+     r"governance|gobernanza|public polic|pol[ií]ticas? p[uú]blicas?|institutional|institucional|regulat|normativ|legislat"),
+    ("Digitalización", "Aceleración del cambio tecnológico e hiperconectividad", f"Hiperconectividad, dependencia digital y riesgo cibernético ({JRC})",
+     r"digitali[sz]|digital transformation|transformaci[oó]n digital|\bict\b|\btics?\b|mobile app|aplicaci[oó]n m[oó]vil|web platform|plataforma web|cloud computing|big data|cyber|ciber"),
+    ("Inteligencia artificial", "Aceleración del cambio tecnológico e hiperconectividad",
+     f"Junto con el cambio climático, el proceso que más amplifica otras amenazas ({STA})",
+     r"artificial intelligence|inteligencia artificial|machine learning|aprendizaje autom|deep learning|aprendizaje profundo|neural network|redes? neuronal"),
+    ("Cadenas de suministro y recursos", "Escasez de recursos agravada; consumo creciente",
+     f"La escasez de recursos naturales es el sexto riesgo a diez años ({WEF})",
+     r"supply chains?|cadenas? de (?:suministro|abastecimiento|valor)|food security|seguridad alimentaria|resource scarcity|escasez de recursos|water scarcity|escasez de agua|desabastecimiento"),
+    ("Cambios sociales", "Cambio en la naturaleza del trabajo; diversificación de la educación",
+     f"Los riesgos sociales ocupan el tercer lugar a dos años y el noveno a diez ({WEF})",
+     r"social change|cambio social|social cohesion|cohesi[oó]n social|polari[sz]|social movements?|movimientos? sociales?|movilizaci[oó]n social|social capital|capital social|lifestyles?|estilos? de vida|future of work|nature of work|trabajo"),
+]
+
+def _tendencia(total, t1, t2) -> str:
+    if total < 10:
+        return "Señal débil"
+    if t1 == 0 or t2 >= 1.5 * t1:
+        return "Creciente"
+    if t2 <= t1 / 1.5:
+        return "Decreciente"
+    return "Estable"
+
+_mot_rows = []
+for motor, jrc, fuentes, patron in MOTORES:
+    m = _e_txt.str.contains(patron, regex=True)
+    a, b = int((m & _e["AÑO"].isin(_p1)).sum()), int((m & _e["AÑO"].isin(_p2)).sum())
+    t1, t2 = a / _n1 * 100 if _n1 else 0, b / _n2 * 100 if _n2 else 0
+    _mot_rows.append(dict(motor=motor, jrc=jrc, fuentes=fuentes, total=a + b, t1=t1, t2=t2,
+                          razon=(t2 / t1) if t1 else float("nan"), tend=_tendencia(a + b, t1, t2)))
+
+_lower = lambda x: x[0].lower() + x[1:] if not x[:2].isupper() else x
+motores_crecen = _lista([r["motor"] for r in _mot_rows if r["tend"] == "Creciente"])
+motores_decrecen = _lista([r["motor"] for r in _mot_rows if r["tend"] == "Decreciente"])
+```
+
+Además de las tecnologías, la prospectiva distingue los motores de cambio o megatendencias, definidas como las fuerzas de largo plazo, observables hoy, que transforman el contexto en el que se generan los riesgos ([JRC, s.f.](https://knowledge4policy.ec.europa.eu/Foresight/Tool/Megatrends-Hub_en)). La investigación colombiana en GRD sigue al mundo en los dos motores que más amplifican el riesgo, el cambio climático y la inteligencia artificial, pero pierde peso en la urbanización y retrocede levemente en la desigualdad y la infraestructura crítica, tres motores que las fuentes globales consideran causas de fondo del riesgo.
+
+El cambio climático y la inteligencia artificial son, según UNDRR y el ISC, los procesos que con más probabilidad crean, modifican o amplifican otras amenazas ([Stauffer et al., 2023](https://council.science/publications/hazards-with-escalation-potential-governing-the-drivers-of-global-and-existential-catastrophes-2)), y los riesgos ambientales ocupan los tres primeros lugares de la perspectiva a diez años del Foro Económico Mundial ([WEF, 2026](https://www.weforum.org/publications/global-risks-report-2026/in-full/global-risks-report-2026-key-findings/)). En la producción colombiana, crecen `{python} motores_crecen` y decrecen `{python} motores_decrecen` (@tbl-motores). La @tbl-tecnologias-mundo resume, a su vez, las tecnologías que señala la agenda internacional y su presencia en Colombia: el país adopta los métodos de análisis de datos, pero explora poco las tecnologías de campo y del mundo físico.
+
+```{python}
+#| echo: false
+#| output: asis
+#| label: tbl-motores
+#| tbl-cap: "**Motores de cambio (megatendencias) relevantes para el riesgo de desastres en el mundo y su presencia en la investigación colombiana en GRD, 2020–2026.** La megatendencia equivalente corresponde a las 14 que vigila el Centro Común de Investigación de la Comisión Europea (JRC, s.f.); la columna de fuentes globales resume lo que señalan el *Global Risks Report 2026* del Foro Económico Mundial (WEF, 2026), el informe de UNDRR y el ISC sobre amenazas con potencial de escalamiento (Stauffer et al., 2023) y el GAR 2025 (UNDRR, 2025b). Las columnas de Colombia cuentan los productos de la hoja `Vigilancia-CTeI` que mencionan el motor, en inglés o en español, en el título, las palabras clave o el objetivo, con el mismo método de la @tbl-emergentes: tasa por cada 100 productos en 2020–2022 frente a 2023–2026; «Creciente» si la tasa crece 50 % o más, «Decreciente» si cae en la misma proporción, «Señal débil» si suma menos de 10 productos. Son búsquedas amplias por palabras clave y deben leerse como indicativas. Fuentes: JRC (s.f.), WEF (2026), Stauffer et al. (2023), UNDRR (2025b) y hoja `Vigilancia-CTeI`, conteo vigente al renderizar el cuaderno."
+_hdr = ["Motor de cambio", "Megatendencia equivalente (JRC)", "Qué señalan las fuentes globales", "Productos en Colombia",
+        "Por 100 (2020–22)", "Por 100 (2023–26)", "Cambio", "Tendencia en Colombia"]
+_lines = ["| " + " | ".join(_hdr) + " |", "|:---|:---|:---|---:|---:|---:|---:|:---|"]
+for r in _mot_rows:
+    raz = "–" if r["razon"] != r["razon"] else "×" + f"{r['razon']:.1f}".replace(".", ",")
+    _lines.append("| " + " | ".join([r["motor"], r["jrc"], r["fuentes"], str(r["total"]), _tasa(r["t1"]), _tasa(r["t2"]), raz, r["tend"]]) + " |")
+print("\n".join(_lines))
+```
+
+```{python}
+#| echo: false
+#| output: asis
+#| label: tbl-tecnologias-mundo
+#| tbl-cap: "**Tecnologías emergentes que señala la agenda internacional para la gestión del riesgo de desastres y su presencia en la investigación colombiana.** La columna de Colombia toma de la @tbl-emergentes el número de productos de la hoja `Vigilancia-CTeI` (2020–2026) y la señal de las filas correspondientes; cuando una tecnología agrupa varias filas, se muestran todas. Fuentes: UNDRR (2025a), UIT et al. (2026), OMM (2023), Levine y Spencer (2022), Bhuyan et al. (2023), OGC (2021), Choi et al. (2023), UNDRR (2025b) y hoja `Vigilancia-CTeI`, conteo vigente al renderizar el cuaderno."
+T4 = "[UNDRR, 2025a](https://www.undrr.org/publication/special-report-use-technology-disaster-risk-reduction)"
+UIT = "[UIT et al., 2026](https://www.itu.int/en/ITU-D/Emergency-Telecommunications/Pages/Publications/ai-ew4all-report.aspx)"
+OMM = "[OMM, 2023](https://wmo.int/resources/meteoworld/meteoworld-december-2023/harnessing-emerging-technologies-disaster-risk-reduction)"
+TEC_MUNDO = [
+    ("Aprendizaje automático y profundo", "Núcleo de la gestión digital del riesgo; su potencial depende de integrarlo con las condiciones sociales y de infraestructura", T4, ["Aprendizaje automático", "Aprendizaje profundo"]),
+    ("Modelos de IA para pronóstico del tiempo", "GraphCast, Pangu-Weather y el AIFS del Centro Europeo, ya operativo; pronóstico inmediato (*nowcasting*)", UIT, ["Modelos de IA para pronóstico"]),
+    ("IA generativa y modelos de lenguaje", "Apoyo a la comunicación y a los usuarios, con riesgo de «alucinaciones»", f"{T4}; {UIT}", ["IA generativa"]),
+    ("IA explicable", "Resultados explicables y trazables, con supervisión humana en decisiones que afectan la vida", UIT, ["IA explicable"]),
+    ("Observación de la Tierra y radar (SAR, InSAR)", "Cartografía de amenazas y deformación, perfiles de riesgo", T4, ["Sensores remotos", "Radar de apertura"]),
+    ("Drones", "Cartografía de alta resolución, evaluación rápida de daños y localización de sobrevivientes", f"{OMM}; {T4}", ["Drones"]),
+    ("Internet de las cosas y sensores de bajo costo", "Monitoreo distribuido para la alerta temprana", OMM, ["Internet de las cosas", "Sensado distribuido"]),
+    ("Gemelos digitales y BIM", "Evaluación de la seguridad de edificios tras un sismo y apoyo a la reconstrucción",
+     f"{OMM}; [Levine y Spencer, 2022](https://doi.org/10.3390/s22030873)", ["Gemelos digitales", "Reconstrucción digital"]),
+    ("Exposición con IA y datos abiertos", "Huellas de edificios y atributos inferidos con aprendizaje automático",
+     "[Bhuyan et al., 2023](https://doi.org/10.1007/s11069-022-05612-4)", ["Evaluación del riesgo con IA"]),
+    ("Plataformas en la nube y cubos de datos", "Integración, interoperabilidad y reutilización de datos", "[OGC, 2021](https://www.ogc.org/initiatives/gdc/)", ["Sistemas de información en la nube"]),
+    ("Flujos de trabajo reproducibles", "Contenedores que empaquetan el entorno de cómputo de los modelos",
+     "[Choi et al., 2023](https://doi.org/10.1016/j.envsoft.2023.105760)", ["Flujos de trabajo reproducibles"]),
+    ("Redes sociales y ciencia ciudadana", "Comunicación, coordinación e información durante las emergencias", f"{T4}; {UIT}", ["Ciencia ciudadana"]),
+    ("Realidad extendida y 5G", "Capacitación, simulación y conectividad", OMM, ["Realidad extendida", "5G"]),
+    ("Financiamiento del riesgo", "Seguros paramétricos, bonos catastróficos e inversión en resiliencia", GAR, ["Financiamiento del riesgo"]),
+]
+_by_label = {r["termino"]: r for r in _emerg_rows}
+def _col_colombia(prefijos) -> str:
+    partes = []
+    for p in prefijos:
+        r = next(v for k, v in _by_label.items() if k.startswith(p))
+        partes.append(f"{r['total']} ({r['senal'].lower()})")
+    return "; ".join(partes)
+_lines = ["| Tecnología | Qué señala la agenda internacional | Fuente | Colombia: productos (señal) |", "|:---|:---|:---|:---|"]
+for tec, agenda, fuente, prefijos in TEC_MUNDO:
+    _lines.append(f"| {tec} | {agenda} | {fuente} | {_col_colombia(prefijos)} |")
+print("\n".join(_lines))
+```
+
+En conclusión, este análisis da una primera respuesta en Colombia a un mandato que la Hoja de Ruta de Ciencia y Tecnología del Marco de Sendai plantea de forma implícita (Anexo 1): aunque ninguna de sus acciones menciona la prospectiva, la hoja de ruta pide evaluar y actualizar el estado de la integración de la ciencia y la tecnología en la reducción del riesgo (acción 3.1.1), dar un enfoque científico a los riesgos emergentes (1.1.6), mejorar la comprensión considerando el riesgo futuro (2.4.2) y revisarse a sí misma cuando surjan nuevas tecnologías y nuevos riesgos, para corregir el rumbo (UNDRR, 2016). Repetir periódicamente esta vigilancia de señales, con los mismos criterios y fuentes, convertiría ese mandato en una práctica de anticipación sostenida para orientar la Estrategia de Fomento de la CTeI en GRD.
+
+## **Preguntas fundamentales para la ciencia y la tecnología de los desastres en Colombia**
+
+```{python}
+#| echo: false
+# Cifras de apoyo para las preguntas fundamentales, tomadas de las tablas de la sección anterior.
+_pf_mot = {r["motor"]: r for r in _mot_rows}
+_pf_raz = lambda m: "–" if _pf_mot[m]["razon"] != _pf_mot[m]["razon"] else "×" + f"{_pf_mot[m]['razon']:.1f}".replace(".", ",")
+_pf_tec = lambda p: next(r for r in _emerg_rows if r["termino"].startswith(p))
+pf_clima, pf_urb, pf_des, pf_inf = (_pf_raz(m) for m in ("Cambio climático", "Urbanización", "Desigualdad", "Infraestructura crítica"))
+pf_dem_n, pf_sal_n, pf_cad_n = (_pf_mot[m]["total"] for m in ("Demografía y migración", "Salud", "Cadenas de suministro y recursos"))
+pf_comp_n = _pf_tec("Riesgo compuesto")["total"]
+pf_eval_n = _pf_tec("Evaluación del riesgo con IA")["total"]
+pf_fin_n = _pf_tec("Financiamiento del riesgo")["total"]
+pf_ml = _pf_tec("Aprendizaje automático")["senal"].lower()
+pf_xai = _pf_tec("IA explicable")["senal"].lower()
+pf_iapron = _pf_tec("Modelos de IA para pronóstico")["senal"].lower()
+```
+
+La ciencia y la tecnología de los desastres en Colombia necesitan pasar de identificar temas de investigación a construir una perspectiva temática de largo plazo, que mire más allá de las demandas inmediatas, formule preguntas fundamentales, establezca prioridades y oriente la financiación científica.
+
+Los ejercicios recientes de prospectiva muestran, además, que esa perspectiva ya no puede ser solo tecnológica: integra el cambio climático, la urbanización, la demografía, la economía, la desigualdad, la infraestructura crítica, la salud, la gobernanza, la digitalización, la inteligencia artificial, las cadenas de suministro y los cambios sociales (@tbl-motores). A partir de los hallazgos de este informe se proponen catorce preguntas fundamentales, organizadas en tres grupos: cómo cambiará el riesgo de desastres (@tbl-preguntas-riesgo), cómo anticiparlo y actuar (@tbl-preguntas-accion) y qué sistema de CTeI se necesita para responderlas (@tbl-preguntas-sistema). Cada pregunta mira más allá de 2040, cruza más de un motor de cambio y, de responderse, orientaría la inversión científica.
+
+| N.º | Pregunta fundamental | Motor de cambio | Fundamento en este informe |
+|:----|:-----------------|:-----------------|:-----------------|
+| 1 | ¿Cómo cambiarán la frecuencia, la intensidad y la combinación de las amenazas hidrometeorológicas en Colombia hacia 2050, y en qué territorios superarán la capacidad de adaptación? | Cambio climático | Es el motor que más crece en la producción colombiana (`{python} pf_clima`), pero la investigación se centra en la amenaza más que en los límites de la adaptación. |
+| 2 | ¿Qué cadenas de efectos entre amenazas naturales, conflicto armado y fallas de servicios esenciales pueden convertir eventos moderados en desastres nacionales? | Riesgo compuesto; gobernanza | El riesgo compuesto y en cascada suma `{python} pf_comp_n` productos; el cruce entre desastres y conflicto es la señal emergente propia del país, y UNDRR y el ISC advierten sobre las amenazas con potencial de escalamiento (Stauffer et al., 2023). |
+| 3 | ¿Cómo se produce hoy el riesgo urbano en los asentamientos informales y las ciudades intermedias, y qué riesgo heredarán esas ciudades en 2050? | Urbanización | Es el único motor que decrece (`{python} pf_urb`), y la evaluación del riesgo con inteligencia artificial y datos abiertos suma `{python} pf_eval_n` productos. |
+| 4 | ¿Cómo modificarán el envejecimiento, la migración y el desplazamiento por desastres quién está expuesto y quién es vulnerable? | Demografía y migración | Suma solo `{python} pf_dem_n` productos, pese a la magnitud de la migración y del desplazamiento en el país. |
+| 5 | ¿En qué medida la desigualdad determina quién sufre las pérdidas y quién se recupera, y qué evidencia necesita la política pública para reducir esa brecha? | Desigualdad | Retrocede levemente (`{python} pf_des`), aunque es el séptimo riesgo global en la perspectiva del Foro Económico Mundial (WEF, 2026). |
+| 6 | ¿Qué infraestructuras críticas y servicios esenciales son los puntos de falla más probables del país, y cómo se propagaría su falla a otros sectores? | Infraestructura crítica | Retrocede levemente (`{python} pf_inf`), y las fuentes globales la señalan como el sistema donde los desastres escalan. |
+| 7 | ¿Cómo interactuarán el cambio climático, las epidemias y los desastres sobre la salud de las poblaciones expuestas? | Salud | Suma `{python} pf_sal_n` productos, concentrados en la pandemia de COVID-19 más que en una agenda de clima y salud. |
+
+: **Preguntas fundamentales sobre cómo cambiará el riesgo de desastres en Colombia.** *Metodología (aplica también a la @tbl-preguntas-accion y la @tbl-preguntas-sistema)*: las catorce preguntas se generaron con inteligencia artificial, con el modelo Claude Opus 5.5 de Anthropic (claude-opus-5-5) usado mediante Claude Code el 1 de diciembre de 2026, a partir de una instrucción del autor y de los hallazgos de este informe. El procedimiento tuvo cuatro pasos: (1) se tomaron como marco los doce motores de cambio de la @tbl-motores y las tecnologías de la @tbl-emergentes y la @tbl-tecnologias-mundo; (2) para cada motor se identificó en los datos del informe una brecha o una señal (crecimiento, retroceso, ausencia de producción científica o desbalance entre procesos); (3) se redactó una pregunta que cumpliera tres criterios: mirar más allá de 2040, cruzar más de un motor de cambio y, de responderse, orientar la inversión científica; y (4) las preguntas se agruparon según las tres preguntas del *Futures Toolkit* (GO-Science, 2024): qué está cambiando, qué significa y qué hacer. Fuentes: hoja `Vigilancia-CTeI`; Hoja de Ruta de Ciencia y Tecnología del Marco de Sendai (UNDRR, 2016); JRC (s.f.); WEF (2026); Stauffer et al. (2023); UNDRR (2025a, 2025b); UIT et al. (2026); FICR (2026); PNUD (s.f.). Las preguntas y la metodología son una propuesta preliminar y deben validarse y priorizarse con expertos y actores; las cifras de la columna de fundamento se calculan al renderizar a partir de la @tbl-emergentes y la @tbl-motores. {#tbl-preguntas-riesgo}
+
+| N.º | Pregunta fundamental | Motor de cambio | Fundamento en este informe |
+|:-----|:-----------------|:---------------|:-----------------|
+| 8 | ¿Qué pronósticos y umbrales permiten actuar antes del impacto, y cuánto reduce las pérdidas la acción anticipatoria en Colombia? | Anticipación | La acción anticipatoria ya funciona en el país (FICR, 2026; PNUD, s.f.), pero no tiene producción científica detectada. |
+| 9 | ¿Qué tecnologías digitales y de inteligencia artificial mejoran de verdad las decisiones, y con qué condiciones de datos, explicabilidad y supervisión humana? | Inteligencia artificial; digitalización | El aprendizaje automático es una señal `{python} pf_ml`, mientras que la IA explicable (`{python} pf_xai`) y los modelos de IA para pronóstico (`{python} pf_iapron`) siguen rezagados; la UIT pide supervisión humana (UIT et al., 2026). |
+| 10 | ¿Por qué el conocimiento del riesgo, que concentra el `{python} proc_con_pct` de la producción, llega tan poco a la reducción y al manejo, y qué mecanismos lo convertirían en decisiones territoriales? | Gobernanza | El desbalance entre procesos es el hallazgo central de este capítulo. |
+| 11 | ¿Cuánto cuesta no invertir en reducción del riesgo, y qué instrumentos financieros, como la protección financiera y los seguros paramétricos, son viables para el país? | Economía | El GAR 2025 sostiene que la resiliencia es rentable (UNDRR, 2025b), pero el financiamiento del riesgo suma `{python} pf_fin_n` productos. |
+| 12 | ¿Qué tan vulnerable es el abastecimiento de alimentos, agua y energía ante desastres simultáneos o prolongados? | Cadenas de suministro | Crece, pero sobre una base muy pequeña (`{python} pf_cad_n` productos). |
+
+: **Preguntas fundamentales sobre cómo anticipar el riesgo de desastres y actuar sobre él.** Las cifras se calculan al renderizar a partir de la @tbl-emergentes y la @tbl-motores. {#tbl-preguntas-accion}
+
+| N.º | Pregunta fundamental | Motor de cambio | Fundamento en este informe |
+|:------|:-----------------|:-----------------|:-----------------|
+| 13 | ¿Qué capacidades científicas necesita el país hacia 2035 para responder estas preguntas, en formación doctoral, datos abiertos, ciencia reproducible y diversidad de género? | Cambios sociales; digitalización | No hay doctorados específicos en GRD, solo el `{python} ca_si_pct` de los productos con dato declarado reporta código abierto, y cerca de tres de cada diez investigadores son mujeres. |
+| 14 | ¿Cómo cambian la percepción del riesgo, la confianza en las instituciones y las prácticas comunitarias, y cómo integrar el conocimiento local e indígena a la ciencia? | Cambios sociales | La Hoja de Ruta de Ciencia y Tecnología pide integrar los conocimientos tradicionales, indígenas y locales (acción 1.2.3; UNDRR, 2016), y el reporte Tech4DRR dedica un capítulo a la inclusión (UNDRR, 2025a). |
+
+: **Preguntas fundamentales sobre el sistema de CTeI que se necesita para responderlas.** {#tbl-preguntas-sistema}
+
+Las preguntas 1 a 7 responden qué futuros de riesgo pueden emerger, las preguntas 8 a 12 qué transformaciones pueden producirlos y con qué herramientas actuar, y las preguntas 13 y 14 qué conocimiento científico se necesita hoy. En la lógica del *Futures Toolkit* ([GO-Science, 2024](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts)), esta lista es un primer documento de temas: el paso siguiente es someterla a expertos y actores, con métodos como las Siete preguntas o el Delphi, para reducirla a cinco o siete preguntas priorizadas que orienten las convocatorias y la financiación de la CTeI en GRD.
 
 ::: {.callout-important style="background-color: #e3f0fbff; padding:20px; border: none !important;" appearance="minimal" icon="false"}
-**Caja 4 \| Mensajes clave de la producción científica de Colombia en GRD.**
+**Caja 4 \| Mensajes clave de la producción científica y tecnológica y de la prospectiva de la CTeI en GRD en Colombia.**
 
 **Instituciones**: La producción científica en GRD está concentrada en un grupo reducido de universidades líderes, confirmando que la generación de conocimiento recae principalmente en el sector académico y no en la industria o el Estado.
 
@@ -2005,6 +2373,10 @@ Un hallazgo metodológico relevante para la vigilancia tecnológica futura es qu
 **Género**: Existe una brecha de género significativa en el talento humano registrado para GRD: de 252 investigadores identificados, el 69% son hombres y el 29% mujeres, lo que puede traducirse en una menor incidencia de las perspectivas de las investigadoras en la agenda científica del sector.
 
 **Producción de tecnologías (patentes)**: El desarrollo tecnológico en GRD es liderado por universidades con participación activa de la industria privada nacional, pero la titularidad colombiana de las patentes varía fuertemente entre subcampos: es baja en instrumentación sísmica de uso industrial y más alta en sistemas de alarma y equipos de rescate, de menor intensidad de capital.
+
+**Tecnologías emergentes y señales débiles**: La investigación colombiana en GRD adopta con rapidez los métodos de análisis de datos, como el aprendizaje automático y el radar satelital, pero explora poco las tecnologías de campo, como los drones y los gemelos digitales; sigue al mundo en el cambio climático y la inteligencia artificial, pero pierde peso en la urbanización.
+
+**Preguntas fundamentales**: La CTeI en GRD necesita pasar de responder demandas inmediatas a una agenda de largo plazo; catorce preguntas fundamentales sobre cómo cambiará el riesgo, cómo anticiparlo y qué capacidades científicas se requieren, una vez priorizadas con expertos y actores, pueden orientar las convocatorias y la financiación hacia 2035–2050.
 :::
 
 # **Transferencia de ciencia y tecnología, e impacto local**
@@ -2019,7 +2391,7 @@ Desde 2024, el MEGIR en su Componente 3 “Acordar planes de fortalecimiento ins
 
 En el reporte MEGIR de 2025, solo 6 departamentos respondieron "SI" a la participación en actividades de CTeI: Antioquia, Caquetá, Cauca, Quindío, Tolima, y Vichada. Sin embargo, ninguno realizó gestiones o inversiones de su presupuesto en CTeI.
 
-En cuanto a los municipios, 71 municipios de 1103 respuestas indicaron que participaron en actividades de CTeI, y 92 municipios respondieron que sí se realizó gestión o inversión de recursos para CTeI. Así mismo, 12 municipios reportaron ejecutar proyectos, y 12 municipios formular proyectos.	
+En cuanto a los municipios, 71 municipios de 1103 respuestas indicaron que participaron en actividades de CTeI, y 92 municipios respondieron que sí se realizó gestión o inversión de recursos para CTeI. Así mismo, 12 municipios reportaron ejecutar proyectos, y 12 municipios formular proyectos.
 
 # Conclusiones
 
@@ -2037,20 +2409,80 @@ En cuanto a los municipios, 71 municipios de 1103 respuestas indicaron que parti
 
 **MEGIR**: La participación territorial en CTeI para GRD es baja, sin inversión departamental real. Existen pocos registros en las encuestas de departamentos y municipios. Aunque sí existe participación en actividades de CTeI, pocos municipios invierten, y muy pocos formulan o ejecutan proyectos. La promoción continua desde los CDGRD y CMGRD hacia los CODECTI es necesaria.
 
+# Declaración sobre el uso de inteligencia artificial {.unnumbered}
+
+En la elaboración de este informe se usó inteligencia artificial generativa como herramienta de apoyo, en concreto Claude Code de Anthropic con los modelos Claude Sonnet 5, Claude Sonnet 5.5 y Claude Opus 5.5, entre agosto y diciembre de 2026. Se usó en cuatro tareas:
+
+1.  **Programación y análisis de datos.** Escritura y revisión del código en Python y Observable que lee las hojas de vigilancia, calcula las cifras del texto y genera las figuras y tablas. Las cifras no se escriben a mano: se recalculan desde los datos en cada actualización del documento.
+2.  **Búsqueda y verificación de fuentes.** Búsqueda de literatura en la web y en OpenAlex, y comprobación de las referencias contra su DOI, su ficha oficial o su texto completo cuando estuvo disponible. Las fuentes que no pudieron leerse completas se citan solo por lo que su ficha oficial permite confirmar.
+3.  **Redacción y edición.** Apoyo en la redacción y la edición de partes del texto, incluidas las secciones de tecnologías emergentes y señales débiles y de preguntas fundamentales, y en la construcción de oraciones temáticas.
+4.  **Generación de propuestas.** Las catorce preguntas fundamentales de la @tbl-preguntas-riesgo, la @tbl-preguntas-accion y la @tbl-preguntas-sistema fueron generadas con inteligencia artificial a partir de los hallazgos del informe, según la metodología descrita en la leyenda de la @tbl-preguntas-riesgo, y son una propuesta preliminar que debe validarse con expertos y actores.
+
+La clasificación de los productos por amenaza (taxonomía HIPs) se hizo con diccionarios de palabras clave curados y revisión manual, sin modelos de lenguaje. Los datos de vigilancia fueron recopilados por personas. La inteligencia artificial no es autora del informe: el autor revisó los resultados y es responsable de su contenido. El código que produce todas las cifras está disponible en el repositorio del documento.
 
 # Referencias
+
+Amanatidou, E., Butter, M., Carabias, V., Könnölä, T., Leis, M., Saritas, O., Schaper-Rinkel, P., & van Rij, V. (2012). On concepts and methods in horizon scanning: Lessons from initiating policy dialogues on emerging issues. *Science and Public Policy*, *39*(2), 208-221. <https://doi.org/10.1093/scipol/scs017>
+
+Bhuyan, K., Van Westen, C., Wang, J., & Meena, S. R. (2023). Mapping and characterising buildings for flood exposure analysis using open-source data and artificial intelligence. *Natural Hazards*, *119*(2), 805-835. <https://doi.org/10.1007/s11069-022-05612-4>
+
+Choi, Y.-D., Roy, B., Nguyen, J., Ahmad, R., Maghami, I., Nassar, A., Li, Z., Castronova, A. M., Malik, T., Wang, S., & Goodall, J. L. (2023). Comparing containerization-based approaches for reproducible computational modeling of environmental systems. *Environmental Modelling & Software*, *167*, 105760. <https://doi.org/10.1016/j.envsoft.2023.105760>
 
 Congreso de Colombia. (2012, 24 de abril). *Ley 1523 de 2012, por la cual se adopta la política nacional de gestión del riesgo de desastres y se establece el Sistema Nacional de Gestión del Riesgo de Desastres y se dictan otras disposiciones*. Diario Oficial No. 48.411. <https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47141>
 
 Congreso de Colombia. (2020, 30 de septiembre). *Ley 2056 de 2020, por la cual se regula la organización y el funcionamiento del Sistema General de Regalías*. <https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=142858>
 
+Cuhls, K. E. (2020). Horizon scanning in foresight – Why horizon scanning is only a part of the game. *Futures & Foresight Science*, *2*(1), e23. <https://doi.org/10.1002/ffo2.23>
+
+FICR (Federación Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja). (2026). *Actuar antes de la crisis: la Cruz Roja Colombiana combina ciencia y anticipación frente al fenómeno de El Niño*. FICR. <https://www.ifrc.org/es/articulo/actuar-antes-crisis-cruz-roja-colombiana-combina-ciencia-y-anticipacion-frente-al-fenomeno>
+
+GO-Science (Government Office for Science). (2024). *The futures toolkit: Tools for futures thinking and foresight across UK government* (2.ª ed.). <https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts>
+
+ISC (International Science Council), UNDRR (United Nations Office for Disaster Risk Reduction), & IRDR (Integrated Research on Disaster Risk). (2021). *A framework for global science in support of risk-informed sustainable development and planetary health*. ISC. <https://doi.org/10.24948/2021.07>
+
+JRC (Joint Research Centre, Comisión Europea). (s.f.). *Megatrends Hub*. Competence Centre on Foresight. <https://knowledge4policy.ec.europa.eu/Foresight/Tool/Megatrends-Hub_en>
+
+Kayser, V., & Blind, K. (2017). Extending the knowledge base of foresight: The contribution of text mining. *Technological Forecasting and Social Change*, *116*, 208-215. <https://doi.org/10.1016/j.techfore.2016.10.017>
+
+Levine, N. M., & Spencer, B. F. (2022). Post-earthquake building evaluation using UAVs: A BIM-based digital twin framework. *Sensors*, *22*(3), 873. <https://doi.org/10.3390/s22030873>
+
+Li, X., Xie, Q., Jiang, J., Zhou, Y., & Huang, L. (2019). Identifying and monitoring the development trends of emerging technologies using patent analysis and Twitter data mining: The case of perovskite solar cell technology. *Technological Forecasting and Social Change*, *146*, 687-705. <https://doi.org/10.1016/j.techfore.2018.06.004>
+
+Ministerio del Interior de Finlandia. (2023). *National risk assessment 2023* (Publications of the Ministry of the Interior 2023:6). <https://urn.fi/URN:ISBN:978-952-324-610-2>
+
 Minciencias (Ministerio de Ciencia, Tecnología e Innovación). (2024). *Modelo de medición de grupos de investigación, desarrollo tecnológico o de innovación y de reconocimiento de investigadores del Sistema Nacional de Ciencia, Tecnología e Innovación 2024* (M601PR04G01, versión 02). Minciencias.
 
 Minciencias (Ministerio de Ciencia, Tecnología e Innovación). (2025). *Resolución No. 1531 de 2025: Por la cual se publican los resultados finales de la Convocatoria Nacional de Actualización y Transición para el Reconocimiento y Medición de Grupos de Investigación, Desarrollo Tecnológico o de Innovación, y para el Reconocimiento de Investigadores del Sistema Nacional de Ciencia, Tecnología e Innovación -- SNCTI 2024 (Convocatoria 957)*.
 
+Mühlroth, C., & Grottke, M. (2022). Artificial intelligence in innovation: How to spot emerging trends and technologies. *IEEE Transactions on Engineering Management*, *69*(2), 493-510. <https://doi.org/10.1109/TEM.2020.2989214>
+
+OGC (Open Geospatial Consortium). (2021). *Towards data cube interoperability*. <https://www.ogc.org/initiatives/gdc/>
+
+OMM (Organización Meteorológica Mundial). (2023, 18 de diciembre). Harnessing emerging technologies for disaster risk reduction. *MeteoWorld*. <https://wmo.int/resources/meteoworld/meteoworld-december-2023/harnessing-emerging-technologies-disaster-risk-reduction>
+
 OMPI (Organización Mundial de la Propiedad Intelectual). (s.f.). *Clasificación Internacional de Patentes (IPC)*. <https://ipcpub.wipo.int/>
 
+Orru, K., Siimsen, K., Hansson, S., Di Bucci, D., & Morsut, C. (2024). *Using foresight techniques in longer-term disaster risk management* (ROADMAP2 Flash Report 1). Union Civil Protection Knowledge Network. <https://civil-protection-knowledge-network.europa.eu/system/files/2024-10/roadmap2-flash-report_1.pdf>
+
 Paz, A., & Pardo-Díaz, C. (2024). Female researchers are under-represented in the Colombian science infrastructure. *PLoS ONE*, *19*(3), e0298964. <https://doi.org/10.1371/journal.pone.0298964>
+
+PNUD (Programa de las Naciones Unidas para el Desarrollo). (s.f.). *Preparación y respuesta ante emergencias* \[Ficha de proyecto, PNUD Colombia\]. <https://www.undp.org/es/node/368571>
+
+Rawat, A., Witt, E. D. Q., Roumyeh, M. L., & Lill, I. (2024). Advanced digital technologies in the post-disaster reconstruction process—A review leveraging small language models. *Buildings*, *14*(11), 3367. <https://doi.org/10.3390/buildings14113367>
+
+Riddell, G. A., van Delden, H., Maier, H. R., & Zecchin, A. C. (2020). Tomorrow's disasters – Embedding foresight principles into disaster risk assessment and treatment. *International Journal of Disaster Risk Reduction*, *45*, 101437. <https://doi.org/10.1016/j.ijdrr.2019.101437>
+
+Romero Torres, M. (s.f.). *Ciencia y tecnología*. MR-Web. <https://mromerot.github.io/web/grd/cienciaytecnologia/cienciaytecnologia.html>
+
+Rossel, P. (2012). Early detection, warnings, weak signals and seeds of change: A turbulent domain of futures studies. *Futures*, *44*(3), 229-239. <https://doi.org/10.1016/j.futures.2011.10.005>
+
+Rotolo, D., Hicks, D., & Martin, B. R. (2015). What is an emerging technology? *Research Policy*, *44*(10), 1827-1843. <https://doi.org/10.1016/j.respol.2015.06.006>
+
+Stauffer, M., Kirsch-Wood, J., Stevance, A.-S., Mani, L., Sundaram, L., Dryhurst, S., & Seifert, K. (2023). *Hazards with escalation potential: Governing the drivers of global and existential catastrophes*. UNDRR; ISC. <https://council.science/publications/hazards-with-escalation-potential-governing-the-drivers-of-global-and-existential-catastrophes-2>
+
+Sun, W., Bocchini, P., & Davison, B. D. (2020). Applications of artificial intelligence for disaster management. *Natural Hazards*, *103*(3), 2631-2689. <https://doi.org/10.1007/s11069-020-04124-3>
+
+UIT (Unión Internacional de Telecomunicaciones), UNDRR (United Nations Office for Disaster Risk Reduction), OMM (Organización Meteorológica Mundial), & FICR (Federación Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja). (2026). *Leveraging AI to enhance multi-hazard early warning systems (MHEWS)* \[Informe del grupo AI for EW4All\]. ISBN 978-92-61-42321-6. <https://www.itu.int/en/ITU-D/Emergency-Telecommunications/Pages/Publications/ai-ew4all-report.aspx>
 
 UNDRR (United Nations Office for Disaster Risk Reduction). (2015). *Marco de Sendai para la Reducción del Riesgo de Desastres 2015-2030*. Naciones Unidas. <https://www.preventionweb.net/files/43291_spanishsendaiframeworkfordisasterri.pdf>
 
@@ -2062,5 +2494,10 @@ UNDRR (United Nations Office for Disaster Risk Reduction). (2022a). *Status of S
 
 UNDRR (United Nations Office for Disaster Risk Reduction). (2024b). *Status of Science and Technology in Disaster Risk Reduction in Asia Pacific 2024*. UNDRR.
 
+UNDRR (United Nations Office for Disaster Risk Reduction). (2025a). *Reporte especial sobre el uso de tecnología para la reducción del riesgo de desastres* \[Special report on the use of technology for disaster risk reduction, Tech4DRR\]. UNDRR. <https://www.undrr.org/publication/special-report-use-technology-disaster-risk-reduction>
+
+UNDRR (United Nations Office for Disaster Risk Reduction). (2025b). *Global assessment report on disaster risk reduction 2025: Resilience pays: Financing and investing for our future*. UNDRR. ISBN 978-92-1-154256-1. <https://www.undrr.org/gar/gar2025>
+
 UNDRR (United Nations Office for Disaster Risk Reduction) & ISC (International Science Council). (2025d). *Hazard definition and classification review: Technical report*. UNDRR; ISC. <https://doi.org/10.24948/2025.05>
-:::
+
+WEF (World Economic Forum). (2026). *Global risks report 2026* (21.ª ed.). WEF. <https://www.weforum.org/publications/global-risks-report-2026/>
