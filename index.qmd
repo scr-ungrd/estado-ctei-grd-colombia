@@ -2298,59 +2298,6 @@ print("\n".join(_lines))
 
 En conclusión, este análisis da una primera respuesta en Colombia a un mandato que la Hoja de Ruta de Ciencia y Tecnología del Marco de Sendai plantea de forma implícita (Anexo 1): aunque ninguna de sus acciones menciona la prospectiva, la hoja de ruta pide evaluar y actualizar el estado de la integración de la ciencia y la tecnología en la reducción del riesgo (acción 3.1.1), dar un enfoque científico a los riesgos emergentes (1.1.6), mejorar la comprensión considerando el riesgo futuro (2.4.2) y revisarse a sí misma cuando surjan nuevas tecnologías y nuevos riesgos, para corregir el rumbo (UNDRR, 2016). Repetir periódicamente esta vigilancia de señales, con los mismos criterios y fuentes, convertiría ese mandato en una práctica de anticipación sostenida para orientar la Estrategia de Fomento de la CTeI en GRD.
 
-## **Preguntas fundamentales para la ciencia y la tecnología de los desastres en Colombia**
-
-```{python}
-#| echo: false
-# Cifras de apoyo para las preguntas fundamentales, tomadas de las tablas de la sección anterior.
-_pf_mot = {r["motor"]: r for r in _mot_rows}
-_pf_raz = lambda m: "–" if _pf_mot[m]["razon"] != _pf_mot[m]["razon"] else "×" + f"{_pf_mot[m]['razon']:.1f}".replace(".", ",")
-_pf_tec = lambda p: next(r for r in _emerg_rows if r["termino"].startswith(p))
-pf_clima, pf_urb, pf_des, pf_inf = (_pf_raz(m) for m in ("Cambio climático", "Urbanización", "Desigualdad", "Infraestructura crítica"))
-pf_dem_n, pf_sal_n, pf_cad_n = (_pf_mot[m]["total"] for m in ("Demografía y migración", "Salud", "Cadenas de suministro y recursos"))
-pf_comp_n = _pf_tec("Riesgo compuesto")["total"]
-pf_eval_n = _pf_tec("Evaluación del riesgo con IA")["total"]
-pf_fin_n = _pf_tec("Financiamiento del riesgo")["total"]
-pf_ml = _pf_tec("Aprendizaje automático")["senal"].lower()
-pf_xai = _pf_tec("IA explicable")["senal"].lower()
-pf_iapron = _pf_tec("Modelos de IA para pronóstico")["senal"].lower()
-```
-
-La ciencia y la tecnología de los desastres en Colombia necesitan pasar de identificar temas de investigación a construir una perspectiva temática de largo plazo, que mire más allá de las demandas inmediatas, formule preguntas fundamentales, establezca prioridades y oriente la financiación científica.
-
-Los ejercicios recientes de prospectiva muestran, además, que esa perspectiva ya no puede ser solo tecnológica: integra el cambio climático, la urbanización, la demografía, la economía, la desigualdad, la infraestructura crítica, la salud, la gobernanza, la digitalización, la inteligencia artificial, las cadenas de suministro y los cambios sociales (@tbl-motores). A partir de los hallazgos de este informe se proponen catorce preguntas fundamentales, organizadas en tres grupos: cómo cambiará el riesgo de desastres (@tbl-preguntas-riesgo), cómo anticiparlo y actuar (@tbl-preguntas-accion) y qué sistema de CTeI se necesita para responderlas (@tbl-preguntas-sistema). Cada pregunta mira más allá de 2040, cruza más de un motor de cambio y, de responderse, orientaría la inversión científica.
-
-| N.º | Pregunta fundamental | Motor de cambio | Fundamento en este informe |
-|:----|:-----------------|:-----------------|:-----------------|
-| 1 | ¿Cómo cambiarán la frecuencia, la intensidad y la combinación de las amenazas hidrometeorológicas en Colombia hacia 2050, y en qué territorios superarán la capacidad de adaptación? | Cambio climático | Es el motor que más crece en la producción colombiana (`{python} pf_clima`), pero la investigación se centra en la amenaza más que en los límites de la adaptación. |
-| 2 | ¿Qué cadenas de efectos entre amenazas naturales, conflicto armado y fallas de servicios esenciales pueden convertir eventos moderados en desastres nacionales? | Riesgo compuesto; gobernanza | El riesgo compuesto y en cascada suma `{python} pf_comp_n` productos; el cruce entre desastres y conflicto es la señal emergente propia del país, y UNDRR y el ISC advierten sobre las amenazas con potencial de escalamiento (Stauffer et al., 2023). |
-| 3 | ¿Cómo se produce hoy el riesgo urbano en los asentamientos informales y las ciudades intermedias, y qué riesgo heredarán esas ciudades en 2050? | Urbanización | Es el único motor que decrece (`{python} pf_urb`), y la evaluación del riesgo con inteligencia artificial y datos abiertos suma `{python} pf_eval_n` productos. |
-| 4 | ¿Cómo modificarán el envejecimiento, la migración y el desplazamiento por desastres quién está expuesto y quién es vulnerable? | Demografía y migración | Suma solo `{python} pf_dem_n` productos, pese a la magnitud de la migración y del desplazamiento en el país. |
-| 5 | ¿En qué medida la desigualdad determina quién sufre las pérdidas y quién se recupera, y qué evidencia necesita la política pública para reducir esa brecha? | Desigualdad | Retrocede levemente (`{python} pf_des`), aunque es el séptimo riesgo global en la perspectiva del Foro Económico Mundial (WEF, 2026). |
-| 6 | ¿Qué infraestructuras críticas y servicios esenciales son los puntos de falla más probables del país, y cómo se propagaría su falla a otros sectores? | Infraestructura crítica | Retrocede levemente (`{python} pf_inf`), y las fuentes globales la señalan como el sistema donde los desastres escalan. |
-| 7 | ¿Cómo interactuarán el cambio climático, las epidemias y los desastres sobre la salud de las poblaciones expuestas? | Salud | Suma `{python} pf_sal_n` productos, concentrados en la pandemia de COVID-19 más que en una agenda de clima y salud. |
-
-: **Preguntas fundamentales sobre cómo cambiará el riesgo de desastres en Colombia.** *Metodología (aplica también a la @tbl-preguntas-accion y la @tbl-preguntas-sistema)*: las catorce preguntas se generaron con inteligencia artificial, con el modelo Claude Opus 5.5 de Anthropic (claude-opus-5-5) usado mediante Claude Code el 1 de diciembre de 2026, a partir de una instrucción del autor y de los hallazgos de este informe. El procedimiento tuvo cuatro pasos: (1) se tomaron como marco los doce motores de cambio de la @tbl-motores y las tecnologías de la @tbl-emergentes y la @tbl-tecnologias-mundo; (2) para cada motor se identificó en los datos del informe una brecha o una señal (crecimiento, retroceso, ausencia de producción científica o desbalance entre procesos); (3) se redactó una pregunta que cumpliera tres criterios: mirar más allá de 2040, cruzar más de un motor de cambio y, de responderse, orientar la inversión científica; y (4) las preguntas se agruparon según las tres preguntas del *Futures Toolkit* (GO-Science, 2024): qué está cambiando, qué significa y qué hacer. Fuentes: hoja `Vigilancia-CTeI`; Hoja de Ruta de Ciencia y Tecnología del Marco de Sendai (UNDRR, 2016); JRC (s.f.); WEF (2026); Stauffer et al. (2023); UNDRR (2025a, 2025b); UIT et al. (2026); FICR (2026); PNUD (s.f.). Las preguntas y la metodología son una propuesta preliminar y deben validarse y priorizarse con expertos y actores; las cifras de la columna de fundamento se calculan al renderizar a partir de la @tbl-emergentes y la @tbl-motores. {#tbl-preguntas-riesgo}
-
-| N.º | Pregunta fundamental | Motor de cambio | Fundamento en este informe |
-|:-----|:-----------------|:---------------|:-----------------|
-| 8 | ¿Qué pronósticos y umbrales permiten actuar antes del impacto, y cuánto reduce las pérdidas la acción anticipatoria en Colombia? | Anticipación | La acción anticipatoria ya funciona en el país (FICR, 2026; PNUD, s.f.), pero no tiene producción científica detectada. |
-| 9 | ¿Qué tecnologías digitales y de inteligencia artificial mejoran de verdad las decisiones, y con qué condiciones de datos, explicabilidad y supervisión humana? | Inteligencia artificial; digitalización | El aprendizaje automático es una señal `{python} pf_ml`, mientras que la IA explicable (`{python} pf_xai`) y los modelos de IA para pronóstico (`{python} pf_iapron`) siguen rezagados; la UIT pide supervisión humana (UIT et al., 2026). |
-| 10 | ¿Por qué el conocimiento del riesgo, que concentra el `{python} proc_con_pct` de la producción, llega tan poco a la reducción y al manejo, y qué mecanismos lo convertirían en decisiones territoriales? | Gobernanza | El desbalance entre procesos es el hallazgo central de este capítulo. |
-| 11 | ¿Cuánto cuesta no invertir en reducción del riesgo, y qué instrumentos financieros, como la protección financiera y los seguros paramétricos, son viables para el país? | Economía | El GAR 2025 sostiene que la resiliencia es rentable (UNDRR, 2025b), pero el financiamiento del riesgo suma `{python} pf_fin_n` productos. |
-| 12 | ¿Qué tan vulnerable es el abastecimiento de alimentos, agua y energía ante desastres simultáneos o prolongados? | Cadenas de suministro | Crece, pero sobre una base muy pequeña (`{python} pf_cad_n` productos). |
-
-: **Preguntas fundamentales sobre cómo anticipar el riesgo de desastres y actuar sobre él.** Las cifras se calculan al renderizar a partir de la @tbl-emergentes y la @tbl-motores. {#tbl-preguntas-accion}
-
-| N.º | Pregunta fundamental | Motor de cambio | Fundamento en este informe |
-|:------|:-----------------|:-----------------|:-----------------|
-| 13 | ¿Qué capacidades científicas necesita el país hacia 2035 para responder estas preguntas, en formación doctoral, datos abiertos, ciencia reproducible y diversidad de género? | Cambios sociales; digitalización | No hay doctorados específicos en GRD, solo el `{python} ca_si_pct` de los productos con dato declarado reporta código abierto, y cerca de tres de cada diez investigadores son mujeres. |
-| 14 | ¿Cómo cambian la percepción del riesgo, la confianza en las instituciones y las prácticas comunitarias, y cómo integrar el conocimiento local e indígena a la ciencia? | Cambios sociales | La Hoja de Ruta de Ciencia y Tecnología pide integrar los conocimientos tradicionales, indígenas y locales (acción 1.2.3; UNDRR, 2016), y el reporte Tech4DRR dedica un capítulo a la inclusión (UNDRR, 2025a). |
-
-: **Preguntas fundamentales sobre el sistema de CTeI que se necesita para responderlas.** {#tbl-preguntas-sistema}
-
-Las preguntas 1 a 7 responden qué futuros de riesgo pueden emerger, las preguntas 8 a 12 qué transformaciones pueden producirlos y con qué herramientas actuar, y las preguntas 13 y 14 qué conocimiento científico se necesita hoy. En la lógica del *Futures Toolkit* ([GO-Science, 2024](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts)), esta lista es un primer documento de temas: el paso siguiente es someterla a expertos y actores, con métodos como las Siete preguntas o el Delphi, para reducirla a cinco o siete preguntas priorizadas que orienten las convocatorias y la financiación de la CTeI en GRD.
-
 ::: {.callout-important style="background-color: #e3f0fbff; padding:20px; border: none !important;" appearance="minimal" icon="false"}
 **Caja 4 \| Mensajes clave de la producción científica y tecnológica y de la prospectiva de la CTeI en GRD en Colombia.**
 
@@ -2375,8 +2322,6 @@ Las preguntas 1 a 7 responden qué futuros de riesgo pueden emerger, las pregunt
 **Producción de tecnologías (patentes)**: El desarrollo tecnológico en GRD es liderado por universidades con participación activa de la industria privada nacional, pero la titularidad colombiana de las patentes varía fuertemente entre subcampos: es baja en instrumentación sísmica de uso industrial y más alta en sistemas de alarma y equipos de rescate, de menor intensidad de capital.
 
 **Tecnologías emergentes y señales débiles**: La investigación colombiana en GRD adopta con rapidez los métodos de análisis de datos, como el aprendizaje automático y el radar satelital, pero explora poco las tecnologías de campo, como los drones y los gemelos digitales; sigue al mundo en el cambio climático y la inteligencia artificial, pero pierde peso en la urbanización.
-
-**Preguntas fundamentales**: La CTeI en GRD necesita pasar de responder demandas inmediatas a una agenda de largo plazo; catorce preguntas fundamentales sobre cómo cambiará el riesgo, cómo anticiparlo y qué capacidades científicas se requieren, una vez priorizadas con expertos y actores, pueden orientar las convocatorias y la financiación hacia 2035–2050.
 :::
 
 # **Transferencia de ciencia y tecnología, e impacto local**
@@ -2411,12 +2356,11 @@ En cuanto a los municipios, 71 municipios de 1103 respuestas indicaron que parti
 
 # Declaración sobre el uso de inteligencia artificial {.unnumbered}
 
-En la elaboración de este informe se usó inteligencia artificial generativa como herramienta de apoyo, en concreto Claude Code de Anthropic con los modelos Claude Sonnet 5, Claude Sonnet 5.5 y Claude Opus 5.5, entre agosto y diciembre de 2026. Se usó en cuatro tareas:
+En la elaboración de este informe se usó inteligencia artificial generativa como herramienta de apoyo, en concreto Claude Code de Anthropic con los modelos Claude Sonnet 5, Claude Sonnet 5.5 y Claude Opus 5.5, entre agosto y diciembre de 2026. Se usó en tres tareas:
 
 1.  **Programación y análisis de datos.** Escritura y revisión del código en Python y Observable que lee las hojas de vigilancia, calcula las cifras del texto y genera las figuras y tablas. Las cifras no se escriben a mano: se recalculan desde los datos en cada actualización del documento.
 2.  **Búsqueda y verificación de fuentes.** Búsqueda de literatura en la web y en OpenAlex, y comprobación de las referencias contra su DOI, su ficha oficial o su texto completo cuando estuvo disponible. Las fuentes que no pudieron leerse completas se citan solo por lo que su ficha oficial permite confirmar.
-3.  **Redacción y edición.** Apoyo en la redacción y la edición de partes del texto, incluidas las secciones de tecnologías emergentes y señales débiles y de preguntas fundamentales, y en la construcción de oraciones temáticas.
-4.  **Generación de propuestas.** Las catorce preguntas fundamentales de la @tbl-preguntas-riesgo, la @tbl-preguntas-accion y la @tbl-preguntas-sistema fueron generadas con inteligencia artificial a partir de los hallazgos del informe, según la metodología descrita en la leyenda de la @tbl-preguntas-riesgo, y son una propuesta preliminar que debe validarse con expertos y actores.
+3.  **Redacción y edición.** Apoyo en la redacción y la edición de partes del texto, incluida la sección de tecnologías emergentes y señales débiles, y en la construcción de oraciones temáticas.
 
 La clasificación de los productos por amenaza (taxonomía HIPs) se hizo con diccionarios de palabras clave curados y revisión manual, sin modelos de lenguaje. Los datos de vigilancia fueron recopilados por personas. La inteligencia artificial no es autora del informe: el autor revisó los resultados y es responsable de su contenido. El código que produce todas las cifras está disponible en el repositorio del documento.
 
@@ -2435,8 +2379,6 @@ Congreso de Colombia. (2020, 30 de septiembre). *Ley 2056 de 2020, por la cual s
 Cuhls, K. E. (2020). Horizon scanning in foresight – Why horizon scanning is only a part of the game. *Futures & Foresight Science*, *2*(1), e23. <https://doi.org/10.1002/ffo2.23>
 
 FICR (Federación Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja). (2026). *Actuar antes de la crisis: la Cruz Roja Colombiana combina ciencia y anticipación frente al fenómeno de El Niño*. FICR. <https://www.ifrc.org/es/articulo/actuar-antes-crisis-cruz-roja-colombiana-combina-ciencia-y-anticipacion-frente-al-fenomeno>
-
-GO-Science (Government Office for Science). (2024). *The futures toolkit: Tools for futures thinking and foresight across UK government* (2.ª ed.). <https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts>
 
 ISC (International Science Council), UNDRR (United Nations Office for Disaster Risk Reduction), & IRDR (Integrated Research on Disaster Risk). (2021). *A framework for global science in support of risk-informed sustainable development and planetary health*. ISC. <https://doi.org/10.24948/2021.07>
 
